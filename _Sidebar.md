@@ -12,7 +12,7 @@ Metrics
 * [Riparian Vegetation](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Riparian)
 * [Fish Cover](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Fish Cover)
 * [Banks](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Riparian)
-* [Large Wood](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Fish Cover)
+* [Large Wood](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Large Wood)
 
 * Habitat Capacity
     * [Calculate Stream Order](https://github.com/SouthForkResearch/gnat/wiki/Calculate-Stream-Order)
