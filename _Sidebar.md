@@ -3,6 +3,7 @@
 Metrics
 * Site Characteristics
   * [Gradient](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/gradient)
+  * [Discharge](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/discharge)
   * [Macroinvertebrate Drift](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/MacroDrift)
   * [Water Chemistry](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/WaterChem)
 * Channel Units
