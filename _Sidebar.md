@@ -3,7 +3,7 @@
 Metrics
 * Site Characteristics
   * [Gradient](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/gradient)
-  * [Macroinvertebrate Drift](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/MacroDrift_12.6.2016)
+  * [Macroinvertebrate Drift](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/MacroDrift)
 * Channel Units
     * [Segment Stream Network](https://github.com/SouthForkResearch/gnat/wiki/Segment-Stream-Network)
   * Step 3 - Geomorphic Attributes
