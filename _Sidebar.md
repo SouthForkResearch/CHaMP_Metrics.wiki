@@ -2,7 +2,7 @@
 
 Metrics
 * Site Characteristics
-  * [Build Network Topology Table](https://github.com/SouthForkResearch/gnat/wiki/Build-Network-Topology-Table)
+  * [Gradient](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/gradient)
   * [Find Network Errors](https://github.com/SouthForkResearch/gnat/wiki/Find-Network-Errors)
 * Channel Units
     * [Segment Stream Network](https://github.com/SouthForkResearch/gnat/wiki/Segment-Stream-Network)
