@@ -9,8 +9,7 @@ Metrics
     * [Segment Stream Network](https://github.com/SouthForkResearch/gnat/wiki/Segment-Stream-Network)
   * Step 3 - Geomorphic Attributes
     * [Stream Sinuosity and Planform](https://github.com/SouthForkResearch/gnat/wiki/Stream-Sinuosity-and-Planform)
-* Substrate
-    * [Calculate Stream Order](https://github.com/SouthForkResearch/gnat/wiki/Calculate-Stream-Order)
+* [Substrate](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Substrate_metrics)
 * Riparian Cover
     * [Calculate Stream Order](https://github.com/SouthForkResearch/gnat/wiki/Calculate-Stream-Order)
 * Large Wood
