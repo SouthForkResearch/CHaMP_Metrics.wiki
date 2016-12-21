@@ -6,8 +6,7 @@ Metrics
   * [Discharge](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/discharge)
   * [Macroinvertebrate Drift](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/MacroDrift)
   * [Water Chemistry](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/WaterChem)
-* Channel Units
-    * [Segment Stream Network](https://github.com/SouthForkResearch/gnat/wiki/Segment-Stream-Network)
+* [Channel Units](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Channel Units)
 * [Substrate](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Substrate_metrics)
 * [Riparian Vegetation](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Riparian)
 * [Fish Cover](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Fish Cover)
