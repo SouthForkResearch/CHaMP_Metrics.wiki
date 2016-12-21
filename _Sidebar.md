@@ -10,14 +10,11 @@ Metrics
   * Step 3 - Geomorphic Attributes
     * [Stream Sinuosity and Planform](https://github.com/SouthForkResearch/gnat/wiki/Stream-Sinuosity-and-Planform)
 * [Substrate](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Substrate_metrics)
-* Riparian Cover
-    * [Calculate Stream Order](https://github.com/SouthForkResearch/gnat/wiki/Calculate-Stream-Order)
-* Large Wood
-    * [Calculate Stream Order](https://github.com/SouthForkResearch/gnat/wiki/Calculate-Stream-Order)
-* Banks
-    * [Calculate Stream Order](https://github.com/SouthForkResearch/gnat/wiki/Calculate-Stream-Order)
-* Fish Cover
-    * [Calculate Stream Order](https://github.com/SouthForkResearch/gnat/wiki/Calculate-Stream-Order)
+* [Riparian Vegetation](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Riparian)
+* [Fish Cover](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Fish Cover)
+* [Banks](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Riparian)
+* [Large Wood](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Fish Cover)
+
 * Habitat Capacity
     * [Calculate Stream Order](https://github.com/SouthForkResearch/gnat/wiki/Calculate-Stream-Order)
 * Geomorphic Change Detection (GCD)
