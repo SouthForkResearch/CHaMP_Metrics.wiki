@@ -6,6 +6,7 @@
   * [Areas and Volumes](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/WaterChem)
   * [Lengths](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/WaterChem)
 * [Widths and Depths](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/MacroDrift)
+* [Side Channels](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/MacroDrift)
 * [Channel Units](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Channel Units)
 * [Substrate Composition](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Substrate_metrics)
 * [Riparian Vegetation](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Riparian)
