@@ -23,4 +23,3 @@
     * [Habitat Suitability Indices](https://github.com/SouthForkResearch/gnat/wiki/Calculate-Stream-Order)
     * [Energetic Capacity](https://github.com/SouthForkResearch/gnat/wiki/Calculate-Stream-Order)
 * Geomorphic Change Detection (GCD)
-    * [Calculate Stream Order](https://github.com/SouthForkResearch/gnat/wiki/Calculate-Stream-Order)
