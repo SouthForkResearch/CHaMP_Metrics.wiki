@@ -12,7 +12,6 @@
 * [Substrate Composition](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Substrate_metrics)
 * [Riparian Vegetation](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Riparian)
 * [Fish Cover](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Fish Cover)
-* [Banks](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Riparian)
 * [Large Wood](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Large Wood)
 * [Water Chemistry](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Large Wood)
 * [Temperature](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Large Wood)
