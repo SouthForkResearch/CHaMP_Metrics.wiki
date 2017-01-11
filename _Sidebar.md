@@ -1,5 +1,6 @@
 [Metrics Home](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki)
 
+* Rationale and Background
 * Site Characteristics
   * [Gradient](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/gradient)
   * [Discharge](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/discharge)
