@@ -2,8 +2,9 @@
 * Rationale and Background
 
 * Site Dimensions
-  * [Gradient](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/gradient)
+  * [Gradient and Sinuosity](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/gradient)
   * [Areas and Volumes](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/WaterChem)
+  * [Lengths](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/WaterChem)
 * [Channel Dimensions](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Channel Units)
   * [Widths and Depths](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/MacroDrift)
 * [Channel Units](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Channel Units)
