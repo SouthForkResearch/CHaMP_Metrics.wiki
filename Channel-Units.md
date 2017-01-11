@@ -1,9 +1,6 @@
 ---
-title: "CHANNEL UNITS"
-section: Metric Group
+CHANNEL UNITS
 ---
-
-##### Metric Category: Channel Units  
   
 
 ### Background/Rationale  
