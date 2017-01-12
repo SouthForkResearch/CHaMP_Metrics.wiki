@@ -8,7 +8,7 @@
   * [Macroinvertebrate Drift](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/MacroDrift)
   * [Solar Input](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Large Wood)
 * Site Shape
-  * [Gradient and Sinuosity](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/gradient)
+  * [Gradient and Sinuosity](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/GradientandSinuosity)
   * [Areas and Volumes](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/WaterChem)
   * [Lengths](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/WaterChem)
 * [Widths and Depths](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/MacroDrift)
