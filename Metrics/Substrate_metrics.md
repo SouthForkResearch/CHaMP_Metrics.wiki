@@ -1,73 +1,167 @@
 ---
-title: SUBSTRATE
-section: Metric Group
+SUBSTRATE COMPOSITION
 ---
-
-# Substrate
-## Rationale
-- Substrate metrics are important components for assessing fish habitat quality. Substrate grain size not only influences the reproductive potential of rivers and streams for Steelhead and Chinook Salmon, but also serves as cover from predators, are locations of energy refugia, and are good indicators of stream health. Therefore, CHaMP quantifies grain size in pools, riffles, and at all channel units and site level. 
-### Metrics
-**Pebble Counts:**
-- D16
-- D50
-- D84
-- Cobble Embeddedness 
- 
-**Channel Unit Substrate Estimates**
+  
 
 
-- Boulders and Cobbles
-- Boulders
-- Coarse and Fine Gravel
-- Cobbles
-- Sand and Fines
+## Background/Rationale
+The distribution and size of stream bed particles provides an indication of potential bed load and mobility, fish cover, and the quality and quantity of spawning areas (Kondolf 1997; Bunte and Abt 2001; Bryce et al. 2008). A diversity of substrate sizes  provides energy refugia for fish and macroinvertebrates while porous substrate and channel morphology interact to increase hyporheic exchange. Fine sediments can fill in interstitial spaces between gravel and cobble resulting in an armoring of the stream bottom that reduces exchange with the hyporheic zone, decreases the quality of spawning habitat which can lead to poor egg survival (Jensen et al. 2009), lower emergence rates (Reiser and White 1988), and can also reduce cover/interstitial spaces used by juvenile salmonids for overwintering (Cunjack 1996). In the Pacific Northwest, much of the stream habitat monitoring in salmon and steelhead bearing streams occurs in coarse gravel and cobble bed streams that inherently have a wide range of substrate particles sizes (Bunte and Abt 2001).
 
-**Pool Tail Fines:**
 ![](http://i.imgur.com/MnZQdbi.jpg)
-### Substrate < 2mm
-Average percentage of pool tail substrates comprised of fine sediment <2 mm.  A fines grid with 50 intersections is placed at three locations at the tail of Slow Water/Pool and Non-Turbulent channel units. For each grid, the number of intersections <2 mm, and 2-6 mm  is recorded for each grid. The percent of fines <2 mm for each grid is calculated by dividing the total number of <2 mm intersections by 50 (intersections) minus the number of nonmeasureable intersections.  Averaged across a site.
-### Substrate < 6mm
-Average percentage of pool tail substrates comprised of fine sediment <6 mm.  A fines grid with 50 intersections is placed at three locations at the tail of Slow Water/Pool and Non-Turbulent channel units. For each grid, the number of intersections <2 mm and 2-6 mm is recorded for each grid. The percent of fines <6 mm for each grid is calculated by adding together the number of <2 mm and 2-6 mm intersections and dividing by 50 (intersections) minus the number of nonmeasureable intersections.  Averaged across a site.
+**Figure 1.** Example of excess fine sediment leading to a filling of interstitial spaces.
+## Methods
+>Substrate composition is measured using three different methods in the CHaMP protocol. These methods include:
+>
+> - Pebble Counts and Embeddedness Estimates
+> - Ocular Estimates, and
+> - Pool Tail Fines Grid Estimates
+#### Pebble Counts and Embeddedness
+>Within a site, 11 particles are measured with a gravelometer at 10 cross-sections (total of 110 pebbles) in fast-water turbulent and non-turbulent channel units. Particle measurements are grouped into sediment size classes (Figure 2).  
+>
+>![](http://i.imgur.com/I3EHixR.png)
+**Figure 2.** Substrate size classes used for grouping pebble count measurements.
 
-### D16
--Diameter of the 16th percentile particle.  Within a site, 11 particles are measured with a gravelometer at 10 cross-sections (total of 110 pebbles) in fast-water turbulent and non-turbulent channel units.  Bedrock measurements are excluded and bank particles are also excluded.
+>Embeddedness for all cobble-sized particles (64 mm – 256 mm) is estimated by determining the percentage of the cobble’s surface that is buried below the surface of the streambed  and the percentage of fine sediment < 2 mm in the substrate immediately surrounding the cobble.
+#### Ocular Estimates
+>Visual estimates of substrate size class composition are conducted within each channel unit (Figure 3). Percent estimates within each channel unit are weighted by the unit areas to arrive at a site level estimate of substrate composition.
+ 
+>![](http://i.imgur.com/dgt33e8.png)
+**Figure 3.** Size classes used for grouping ocular estimates of substrate within each channel unit.
 
-### D50
--Diameter of the 50th percentile particle.  Within a site, 11 particles are measured with a gravelometer at 10 cross-sections (total of 110 pebbles) in fast-water turbulent and non-turbulent channel units.  Bedrock measurements are excluded and bank particles are also excluded.
-### D84
--Diameter of the 84th percentile particle.  Within a site, 11 particles are measured with a gravelometer at 10 cross-sections (total of 110 pebbles) in fast-water turbulent and non-turbulent channel units.  Bedrock measurements are excluded and bank particles are also excluded.
-### Cobble Embeddedness
--Embeddedness is estimated as the product of the percentage of the cobble’s surface that is buried below the surface of the streambed and the percentage of fine sediment < 2 mm in the substrate immediately surrounding the cobble. The average embeddedeness is calculated across all 65-200 mm particles  at the site (out of 110 measured pebbles).
+#### Pool Tail Fines
+>Fine sediment <2 mm and particles from 2-6 mm are measured at the tail of Slow Water/Pool and Fast Water Non-Turbulent channel units using a fines grid (Figure 4). Measurements are done using a grid with 50 intersections at three locations within the tail. The percent of fines <2 mm and <6 mm for each grid is calculated by dividing the total number of by 50 (intersections) minus the number of non-measureable intersections and averaged across all grid measurements at a site. 
+>
+![](http://i.imgur.com/jHguOYw.jpg)
+**Figure 4.** Measuring Pool Tail Fines using a fines grid and viewer.
 
-### Substrate Est: Boulders
--Visual estimate of the percent of boulders within the wetted site area.   Estimated for each channel unit, then weighted by channel unit area to arrive at site-wide estimate.  Estimates are rounded to the nearest 5% for a total of 100%; 1% denotes minimal presence. 
-
+## Metrics
+### Pebble Counts and Embeddedness
 
 
+|Metric Name|Metric Short Name|Unit of Measure|Ecological Concern|Engine
+|:---|:---|:---|:---|:---|
+|Substrate: D16|SubD16   |mm	  |Substrate|Aux|
+|Substrate: D50|SubD50      |mm	  |Substrate|Aux|
+|Substrate: D84|SubD84       |mm	  |Substrate|Aux|
+|Substrate: Embeddedness Avg|SubEmbed_Avg|Percent |Substrate|Aux|
+
+#### Protocol Years
+>2011-Present  
+
+#### Definitions
+>#####D16
+>Diameter of the 16th percentile particle.
+>#####D50
+> Median (50th percentile) particle diameter.
+>#####D84
+> Diameter of the 84th percentile particle.
+>#####Embeddedness Avg
+> Average cobble embeddedness.
+#### Calculations
+>#####D16
+>Diameter of the 16th percentile particle.
+>#####D50
+> Median (50th percentile) particle diameter.
+>#####D84
+> Diameter of the 84th percentile particle.
+>#####Embeddedness Avg
+> Average(percent buried x percent fines)
 
 ----------
 
+### Ocular Estimates
+
+|Metric Name|Metric Short Name|Unit of Measure|Ecological Concern|Engine
+|:---|:---|:---|:---|:---|
+|Substrate Est: Boulders|SubEstBldr   |Percent	  |Substrate|Aux+RBT|
+|Substrate Est: Cobbles|SubEstCbl      |Percent  |Substrate|Aux+RBT|
+|Substrate Est: Coarse and Fine Gravel|SubEstGrvl|Percent|Substrate|Aux+RBT|
+|Substrate Est: Sand and Fines|SubEstSandFines|Percent |Substrate|Aux+RBT|
+
+#### Protocol Years
+>2011-Present  
+
+#### Definitions
+>#####Substrate Est: Boulders
+>Percent of boulders (256-4000 mm) within the wetted site area.
+>#####Substrate Est: Cobbles
+> Percent of cobbles (64-256 mm) within the wetted site area.
+>#####Substrate Est: Coarse and Fine Gravel
+> Percent of coarse and fine gravel (2-64 mm) within the wetted site area.
+>#####Substrate Est: Sand and Fines
+> Percent of sand and fine sediment (0.01-2 mm) within the wetted site area.
+
+#### Calculations
+>#####Substrate Est: Boulders
+>Sum((proportion of Boulders<sub>1-*n* </sub> * channel unit area<sub>1-*n* </sub>) / (sum of all channel unit areas<sub>1-*n* </sub>)) * 100
+>#####Substrate Est: Cobbles
+>Sum((proportion of Cobbles<sub>1-*n* </sub> * channel unit area<sub>1-*n* </sub>) / (sum of all channel unit areas<sub>1-*n* </sub>)) * 100
+>#####Substrate Est: Coarse and Fine Gravel
+>Sum(((proportion of Coarse Gravel + Fine Gravel<sub>1-*n* </sub>) * channel unit area<sub>1-*n* </sub>) / (sum of all channel unit areas<sub>1-*n* </sub>)) * 100
+>#####Substrate Est: Sand and Fines
+>Sum(((proportion of Sand + Fines<sub>1-*n* </sub>) * channel unit area<sub>1-*n* </sub>) / (sum of all channel unit areas<sub>1-*n* </sub>)) * 100
+
+----------
+### Pool Tail Fines
+
+|Metric Name|Metric Short Name|Unit of Measure|Ecological Concern|Engine
+|:---|:---|:---|:---|:---|
+|Substrate < 2mm|SubLT2   |Percent	  |Substrate|Aux|
+|Substrate < 6mm|SubLT6   |Percent  |Substrate|Aux|
+
+#### Protocol Years
+>2011-Present  
+
+#### Definitions
+>#####Substrate < 2mm
+>Average percentage of pool tail substrates comprised of fine sediment <2 mm.
+>#####Substrate < 6mm
+>Average percentage of pool tail substrates comprised of sediment <6 mm.
+
+#### Calculations
+>#####Substrate < 2mm
+>Average<sub>Grid1-*n* </sub>((count of fines <2 mm) / (50 - count of non-measurable grid intersections)) * 100
+
+>#####Substrate < 6mm
+>Average<sub>Grid1-*n* </sub>((count of fines <2 mm + count of fines 2-6 mm) / (50 - count of non-measurable grid intersections)) * 100
+
+
+----------
+### Metric/Method Changes
+		Refer to Appendix H: Revising the Protocol in the 2015 CHaMP Protocol P.127
+### Metric Diagnostics
+		INSERT LINK TO PAGE W/ VARIANCE DECOMP RESULTS FOR ALL METRICS/YEARS
+### Metric Applications
+>In conjunction with other geomorphic attributes, substrate metrics can be used to track changes at a site over time, either  by natural variation, human impacts, or both.
+
+
+>Substrate measurements and metrics also provide inputs to models. For example:
+>
+> - D84 from pebble counts is used as an input to provide a roughness estimate for running hydraulic models.
+> - Ocular substrate estimates at the channel unit level are used as inputs to habitat suitability modeling.
 
 
 
-## Metrics
-### Metric Category (Substrate)
-**Metric Name(s):** (Pool tail fines <2mm and <6mm, D16,D50,D84,Cobble Embeddedness, Channel Unit Estimates of all substrate size classes)  
-**Metric Engine:** (Aux, Aux+RBT,)  
-**Metric ID(s):**  
-**Unit of Measure:**
-**Protocol Years:** 2011-2015 (all page numbers are from the 2015 protocol)  
-Ocular Substrate Composition P. 58
-Pool Tail Fines P.59
-Particle Size Distribution and Cobble Embeddedness P.67
+### References
+>Bryce, S. A., G. A. Lomnicky, P. R. Kaufmann, L. S. McAllister, and T. L. Ernst. 2008. Development of Biologically Based Sediment Criteria in Mountain Streams of the Western United States. North American Journal of Fisheries Management 28:1714-1724.
+>
+>Bunte, K., and S. R. Abt. 2001. Sampling surface and subsurface particle-size distributions in wadeable gravel- and cobble-bed streams for analyses in sediment transport, hydraulics, and streambed monitoring. General Technical Report. RMRS-GTR-74. Fort Collins, CO: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 428 p.
+>
+>Cunjack, R. A. 1996. Winter habitat of selected stream fishes and potential impacts from land-use activity. Canadian Journal of Fisheries and Aquatic Sciences 53:267–282.
+>
+>Heitke, J.D., E.J. Archer, D.D. Dugaw, B.A. Bouwes, E.A. Archer, R.C. Henderson, and J.L. Kershner. 2008. Effectiveness monitoring for streams and riparian areas: sampling protocol for stream channel attributes. PACFISH/INFISH Biological Opinion (PIBO) Effectiveness Monitoring Program, Logan, UT.
+
+>Jensen, D.W., E. A. Steel, A.H. Fullerton, and G.R. Pess. 2009. Impact of Fine Sediment on Egg-To-Fry Survival of Pacific Salmon: A Meta-Analysis of Published Studies. Reviews in Fisheries Science, 17: 3, 348 -359. DOI: 10.1080/10641260902716954URL: http://dx.doi.org/10.1080/10641260902716954
+>
+
+>Kondolf, G. M. 1997. Application of the pebble count: Notes on purpose, methods and variants. Journal of the American Water Resources Association 38:79-87.
+
+>Peck, D. V., Herlihy, A. T., Hill, B. H., Hughes, R. M., Kaufmann, P. R., Klemm, D.J., Lazorchak, J. M., McCormick, F. H., Peterson, S. A., Ringold, P. L., Magee, T. & Cappaert, M. R..  2005.  Environmental Monitoring and Assessment Program - Surface Waters Western Pilot Study: Field Operations Manual for Wadeable Streams. EPA Report EPA 600/R-05/xxx, U.S. Environmental Protection Agency, Office of Research and Development, Washington, DC.
+
+>Reiser, D.W., and R.G. White. 1988. Effects of Two Sediment Size-Classes on Survival of Steelhead and Chinook Salmon Eggs. North American Journal of Fisheries Management 1988; 8: 432-437. doi: 10.1577/1548-8675(1988)008<0432:EOTSSC>2.3.CO;2
 
 
+### Applicability Example
 
 
-## Metric/Method Changes
-Refer to Appendix H: Revising the Protocol in the 2015 CHaMP Protocol P.127
-
-## References
-Heitke, J., 
-Peck, D. V., Herlihy, A. T., Hill, B. H., Hughes, R. M., Kaufmann, P. R., Klemm, D.J., Lazorchak, J. M., McCormick, F. H., Peterson, S. A., Ringold, P. L., Magee, T. & Cappaert, M. R..  2005.  Environmental Monitoring and Assessment Program - Surface Waters Western Pilot Study: Field Operations Manual for Wadeable Streams. EPA Report EPA 600/R-05/xxx, U.S. Environmental Protection Agency, Office of Research and Development, Washington, DC.
-
+![](http://i.imgur.com/a6EVOpS.png)

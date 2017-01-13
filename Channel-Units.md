@@ -37,15 +37,15 @@ Channel units provide the finest scale of resolution for which data is collected
 |???? |Fast Turbulent Frequency    |FstTurb_Freq     |Count/100m	  |Instream Structural Complexity|RBT+Aux|
 |???? |Fast Non Turbulent Frequency|FstNT_Freq       |Count/100m	  |Instream Structural Complexity|RBT+Aux|
 
-#### Protocol Years: 
+#### Protocol Years
 >2011-Present  
 
-#### Definition:
+#### Definition
 > Number of Tier 1 channel unit type (Slow Water/Pool, Fast Turbulent, Fast Non Turbulent) per 100 meters.
 
 	Note: Tier II Off-Channel units are not included in Tier I Slow Water/Pool frequency calculations.
 
-#### Calculation:
+#### Calculation
 >(Count of Tier I Type / site length) * 100  
 
 ----------
@@ -59,14 +59,14 @@ Channel units provide the finest scale of resolution for which data is collected
 |???? |Fast Turbulent Volume    |FstTurb_Vol     |m<sup>3</sup>	  |Instream Structural Complexity|RBT+Aux|
 |???? |Fast Non Turbulent Volume|FstNT_Vol       |m<sup>3</sup>	  |Instream Structural Complexity|RBT+Aux|
 
-#### Protocol Years: 
+#### Protocol Years
 >2011-Present 
  
 
-#### Definition:
+#### Definition
 > Total wetted volume of Tier I channel unit type (Slow Water/Pool, Fast Turbulent, Fast Non Turbulent) at a site.
 
-#### Calculation:   
+#### Calculation
 >Within each Tier I channel unit type boundary: sum((water surface elevation - bed elevation) x 0.1m<sup>2</sup>)  
 >The volume for each raster cell within a channel unit type is calculated by subtracting the elevation of the stream bed (DEM) from the elevation of the water surface (WSDEM). The elevation difference in each cell is multiplied by the area of each cell.
 
@@ -77,14 +77,14 @@ Channel units provide the finest scale of resolution for which data is collected
 
 |CMID|Metric Name|Metric Short Name|Unit of Measure|Ecological Concern|Engine
 |:----|:---|:---|:---|:---|:---|
-|???? |Slow Water/Pool Percent   |SlowWater_Pct   |%	  |Instream Structural Complexity|RBT+Aux|
-|???? |Fast Turbulent Percent    |FstTurb_Pct     |%	  |Instream Structural Complexity|RBT+Aux|
-|???? |Fast Non Turbulent Percent|FstNT_Pct       |%	  |Instream Structural Complexity|RBT+Aux|
+|???? |Slow Water/Pool Percent   |SlowWater_Pct   |Percent	  |Instream Structural Complexity|RBT+Aux|
+|???? |Fast Turbulent Percent    |FstTurb_Pct     |Percent	  |Instream Structural Complexity|RBT+Aux|
+|???? |Fast Non Turbulent Percent|FstNT_Pct       |Percent	  |Instream Structural Complexity|RBT+Aux|
 
 #### Definition		
 > Percent of wetted area that is identified as a Tier I channel unit type (Slow Water/Pool, Fast Turbulent, Fast Non Turbulent).
 
-#### Calculation:
+#### Calculation
 >(Total Tier I Area / Site Wetted Area) * 100
 
 ### Residual Pool Depth
@@ -93,14 +93,14 @@ Channel units provide the finest scale of resolution for which data is collected
 |:----|:---|:---|:---|:---|:---|
 |???? |Residual Pool Depth   |PoolResidDpth  |m	  |Instream Structural Complexity|RBT+Aux|
 
-#### Protocol Years: 
+#### Protocol Years
 >2011-Present  
 
-#### Definition:
+#### Definition
 > The average difference between the maximum depth and downstream end depth of all Tier I Slow Water/Pool channel units 
 
 
-#### Calculation:
+#### Calculation
 >Average of (pool max depth - pool tail (exit) depth) for all Slow Water/Pool units 
 
 ----------

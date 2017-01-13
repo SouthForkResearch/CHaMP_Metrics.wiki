@@ -83,14 +83,14 @@ Gradient, sinuosity, and braidedness are all derived from the topographic survey
 
 
 ----------
->## Metric/Method Changes
+>### Metric/Method Changes
 		INSERT LINK TO PAGE WITH METRIC/METHOD CHANGES OVER TIME
-## Metric Diagnostics
+### Metric Diagnostics
 		INSERT LINK TO PAGE W/ VARIANCE DECOMP RESULTS FOR ALL METRICS/YEARS
-## Metric Application(s)
+### Metric Application(s)
 >These metrics can be used to help identify the geomorphic reach type of a site, as well as  describe the geomorphic condition and geomorphic recovery potential of a site. Also, these metrics can be used to track changes of a site over time, either natural changes or responses to stream rehabilitation projects.
 > 
->In conjunction with other geomorphic attributes of a channel, channel gradient is a channel change diagnostic and my be used to track changes to either natural variation, human impacts, or both.
+>In conjunction with other geomorphic attributes of a channel, channel gradient is a channel change diagnostic and may be used to track changes to either natural variation, human impacts, or both.
 
 
 ### References
