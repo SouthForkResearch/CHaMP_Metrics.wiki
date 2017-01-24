@@ -12,16 +12,20 @@ Channel planform, which is the pattern of the channel as seen from above, is a f
 Gradient, sinuosity, and braidedness are all derived from the topographic survey data.
 
 >Gradient is determined by deriving the water surface elevations at the top and bottom of the site, calculating the difference in these elevations (rise), and dividing by the length of the thalweg (Figure 1).
+>
 ![](http://i.imgur.com/yNzM9pn.png)
 **Figure 1.** Planform and longitudinal profile view of water surface elevations used to derive gradient from topographic survey data.
 
 >Sinuosity is determined by deriving the thalweg length and dividing that length by the straight line distance between the start and end points of the thalweg (Figure 2).
+>
 ![](http://i.imgur.com/YlOfCEY.png)
 **Figure 2.** Planform view of the thalweg illustrating how sinuosity is derived from topographic survey data.
 
 >Braidedness is determined by deriving the centerline length of the main channel and dividing it by the total centerline lengths of all channels (main channel + qualifying side channels; Figure 3).
+>
 ![](http://i.imgur.com/VZg94S3.png)
-**Figure 3.** Planform view of the wetted mainstem (red) and side channel (blue) centerlines used to derive braidedness from topographic survey data.
+
+>**Figure 3.** Planform view of the wetted mainstem (red) and side channel (blue) centerlines used to derive braidedness from topographic survey data.
 >
 
 ### Metrics
