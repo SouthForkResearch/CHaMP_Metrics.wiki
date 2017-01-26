@@ -56,22 +56,24 @@ Lengths describe the longitudinal extent of a site and can be used to standardiz
 ----------
 ### Metric/Method Changes
 >From 2011-2013, the wetted and bankfull centerlines only included the main channel. Small Side Channels were not identified as unique channel units in the field and centerlines did not split around qualifying island. Surveys are currently being updated to include both mainstem and side channel centerlines where applicable. For additional information on changes to data collecten methods, refer to Appendix H: Revising the Protocol in the 2015 CHaMP Protocol P.127.
+>
 ### Metric Diagnostics
 		INSERT LINK TO PAGE W/ VARIANCE DECOMP RESULTS FOR ALL METRICS/YEARS
+
 ### Metric Applications
 >Metrics that use site lengths as part of calculations include:
 >
 >|Metric Name|Site Length Metric Used in Calculation|
-|:---|:---|
-|Gradient|Thalweg Length|
-|Sinuosity|Thalweg Length|
-|Slow Water Frequency|Wetted Site Length|
-|Fast Turbulent Frequency|Wetted Site Length|
-|Fast NonTurbulent Frequency|Wetted Site Length|
-|Large Wood Frequency: Wetted|Wetted Site Length|
-|Large Wood Frequency: Bankfull|Wetted Site Length|
-|Wetted Channel Braidedness|Wetted Site Length & Wetted Channel Total Length|
-|Bankfull Channel Braidedness|Bankfull Site Length & Wetted Channel Total Length| 
+>|:---|:---|
+>|Gradient|Thalweg Length|
+>|Sinuosity|Thalweg Length|
+>|Slow Water Frequency|Wetted Site Length|
+>|Fast Turbulent Frequency|Wetted Site Length|
+>|Fast NonTurbulent Frequency|Wetted Site Length|
+>|Large Wood Frequency: Wetted|Wetted Site Length|
+>|Large Wood Frequency: Bankfull|Wetted Site Length|
+>|Wetted Channel Braidedness|Wetted Site Length & Wetted Channel Total Length|
+>|Bankfull Channel Braidedness|Bankfull Site Length & Wetted Channel Total Length| 
 
 
 ### References
