@@ -9,7 +9,7 @@
   * [Solar Input](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Large Wood)
 * Site Shape
   * [Gradient and Sinuosity](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/GradientandSinuosity)
-  * [Areas and Volumes](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/WaterChem)
+  * [Areas and Volumes](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Areas__Volumes)
   * [Lengths](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/WaterChem)
 * [Widths and Depths](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/MacroDrift)
 * [Side Channels](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/MacroDrift)
