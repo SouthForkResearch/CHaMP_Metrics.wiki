@@ -5,10 +5,11 @@ SUBSTRATE COMPOSITION
 
 
 ### Background/Rationale
-The distribution and size of stream bed particles provides an indication of potential bed load and mobility, fish cover, and the quality and quantity of spawning areas (Kondolf 1997; Bunte and Abt 2001; Bryce et al. 2008). A diversity of substrate sizes  provides energy refugia for fish and macroinvertebrates while porous substrate and channel morphology interact to increase hyporheic exchange. Fine sediments can fill in interstitial spaces between gravel and cobble resulting in an armoring of the stream bottom that reduces exchange with the hyporheic zone, decreases the quality of spawning habitat which can lead to poor egg survival (Jensen et al. 2009), lower emergence rates (Reiser and White 1988), and can also reduce cover/interstitial spaces used by juvenile salmonids for overwintering (Cunjack 1996). In the Pacific Northwest, much of the stream habitat monitoring in salmon and steelhead bearing streams occurs in coarse gravel and cobble bed streams that inherently have a wide range of substrate particles sizes (Bunte and Abt 2001).
+The distribution and size of stream bed particles provides an indication of potential bed load and mobility, fish cover, and the quality and quantity of spawning areas (Kondolf 1997; Bunte and Abt 2001; Bryce et al. 2008). A diversity of substrate sizes  provides energy refugia for fish and macroinvertebrates while porous substrate and channel morphology interact to increase hyporheic exchange. Fine sediments can fill in interstitial spaces between gravel and cobble resulting in an armoring of the stream bottom that reduces exchange with the hyporheic zone, decreases the quality of spawning habitat which can lead to poor egg survival (Figure 1; Jensen et al. 2009), lower emergence rates (Reiser and White 1988), and can also reduce cover/interstitial spaces used by juvenile salmonids for overwintering (Cunjack 1996). In the Pacific Northwest, much of the stream habitat monitoring in salmon and steelhead bearing streams occurs in coarse gravel and cobble bed streams that inherently have a wide range of substrate particles sizes (Bunte and Abt 2001).
 
-![](http://i.imgur.com/MnZQdbi.jpg)
-**Figure 1.** Example of excess fine sediment leading to a filling of interstitial spaces.
+
+![](http://i.imgur.com/3FZpFEo.jpg)
+**Figure 1.** Example of A) substrate used by steelhead for spawning and B) excess fine sediment leading to a filling of interstitial spaces.
 ## Methods
 >Substrate composition is measured using three different methods in the CHaMP protocol. These methods include:
 >
@@ -46,7 +47,9 @@ The distribution and size of stream bed particles provides an indication of pote
 |Substrate: Embeddedness Avg|SubEmbed_Avg|Percent |Substrate|Aux|
 
 #### Protocol Years
->2011-Present  
+>Substrate D16, D50, D84: 2011-Present
+>
+>Substrate Embeddedness Avg: 2012-Present    
 
 #### Definitions
 >#####D16
@@ -58,6 +61,7 @@ The distribution and size of stream bed particles provides an indication of pote
 >#####Embeddedness Avg
 > Average cobble embeddedness.
 #### Calculations
+	Need to add this calculation.
 >#####D16
 >Diameter of the 16th percentile particle.
 >#####D50
@@ -128,7 +132,12 @@ The distribution and size of stream bed particles provides an indication of pote
 
 ----------
 ### Metric/Method Changes
-		Refer to Appendix H: Revising the Protocol in the 2015 CHaMP Protocol P.127
+> #####Pebble Counts and Embeddedness
+> - From 2011-2012, 210 particles were measured. Starting in 2013, the number of measured particles was reduced to 110.
+> - In 2011, cobble embeddedness was estimated as the percentage of a cobbles surface surrounded by fine sediment. Starting in 2012, the measurements of percent buried and the percent of the buried portion surrounded by fines were added to reduce observer variability.
+> #####Pool Tail Fines
+> - In 2011, fines were measured in the first 10 scour and plunge pools in the main channel. Starting in 2012, fines were measured in the first 10 scour and plunge pools in both the main channel and large side channels. If there were <10 pools at a site, additional fines measurements were conducted in fast water non-turbulent channel units in main channel.
+
 ### Metric Diagnostics
 		INSERT LINK TO PAGE W/ VARIANCE DECOMP RESULTS FOR ALL METRICS/YEARS
 ### Metric Applications
