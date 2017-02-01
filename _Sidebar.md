@@ -11,7 +11,7 @@
   * [Gradient and Sinuosity](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/GradientandSinuosity)
   * [Areas and Volumes](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Areas__Volumes)
   * [Lengths](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Lengths)
-* [Widths and Depths](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/MacroDrift)
+* [Widths and Depths](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/WidthsAndDepths)
 * [Side Channels](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/MacroDrift)
 * [Channel Units](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Channel Units)
 * [Substrate Composition](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Substrate_metrics)
