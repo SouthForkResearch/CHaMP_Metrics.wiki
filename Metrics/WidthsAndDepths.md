@@ -54,7 +54,7 @@ Width to depth ratios describe the cross-sectional shape of a channel and indica
 > **Figure 3.** Slow Water/Pool channel unit delineation, thalweg, and longitudinal profile of channel unit from which Residual Pool Depth is calculated.
 
 #### Width To Depth Ratio
-> Wetted and Bankfull Width To Depth Ratios are calculated from the cross-section data. Widths are derived from cross-sections and depths are derived at equally spaced intervals along each cross-section (every 0.1m) from the water depth raster.
+> Wetted and Bankfull Width To Depth Ratios are calculated from the cross-section data. Widths are derived from cross-sections and depths are derived at 10 equally spaced intervals along each cross-section from the water depth raster.
 > 
 ## Metrics
 ### Widths
@@ -63,10 +63,10 @@ Width to depth ratios describe the cross-sectional shape of a channel and indica
 |Metric Name|Metric Short Name|Unit of Measure|Ecological Concern|Engine
 |:---|:---|:---|:---|:---|
 |Wetted Width Avg|WetWdth_Avg  |m	  |Channel Form|RBT|
-|Wetted Width CV|WetWdth_CV     |m  |Channel Form|RBT|
+|Wetted Width CV|WetWdth_CV     |dimensionless  |Channel Form|RBT|
 |Wetted Width Integrated|WetWdth_Int    |m  |Channel Form|RBT|
 |Wetted Width Avg|BfWdth_Avg      |m	  |Channel Form|RBT|
-|Wetted Width Avg|BfWdth_CV       |m	  |Channel Form|RBT|
+|Wetted Width Avg|BfWdth_CV       |dimensionless	  |Channel Form|RBT|
 |Bankfull Width Integrated|BfWdthInt       |m	  |Channel Form|RBT|
 
 #### Protocol Years
@@ -78,7 +78,7 @@ Width to depth ratios describe the cross-sectional shape of a channel and indica
 >#####Wetted Width CV
 > Coefficient of Variation of the wetted channel width measured from cross-sections.
 >#####Wetted Width Integrated
-Average width of the wetted polygon for a site.
+>Average width of the wetted polygon for a site.
 >#####Bankfull Width Avg
 >Average width of the bankfull channel measured from cross-sections.
 >#####Bankfull Width CV
@@ -101,4 +101,89 @@ Average width of the wetted polygon for a site.
 >#####Bankfull Width Integrated
 > Bankfull Area / Bankfull Site Length
 
+
+### Depths
+
+|Metric Name|Metric Short Name|Unit of Measure|Ecological Concern|Engine
+|:---|:---|:---|:---|:---|
+|Wetted Depth SD|DpthWet_SD  |m	  |Channel Form|RBT|
+|Bankfull Depth Avg|DpthBf_Avg |m  |Channel Form|RBT|
+|Bankfull Depth Max|DpthBf_Max    |m  |Channel Form|RBT|
+|Thalweg Depth Avg|DpthThlwg_Avg     |m	  |Channel Form|RBT|
+|Thalweg Depth CV|DpthThlwg_CV      |dimensionless	  |Channel Form|RBT|
+|Residual Pool Depth|PoolResidDpth      |m	  |Channel Form|RBT|
+
+#### Protocol Years
+>2011-Present   
+
+#### Definitions
+>#####Wetted Depth SD
+>Standard Deviation of water depths within the wetted channel.
+>#####Bankfull Depth Avg
+> Average depth of the bankfull channel.
+>#####Bankfull Depth Max
+>Maximum depth of the bankfull channel.
+>#####Thalweg Depth Avg
+>Average of thalweg depths at a site.
+>#####Thalweg Depth CV
+> Coefficient of Variation (CV) of thalweg depths at a site.
+>#####Residual Pool Depth
+> The average difference between the minimum pool elevation (maximum depth) and downstream end elevation (pool tail) of all Slow Water/Pool channel units.
+
+
+#### Calculations
+>#####Wetted Depth SD
+>StdDev(wetted depth <sub>1-*n* </sub>)
+>#####Bankfull Depth Avg
+> Average(bankfull depth <sub>1-*n* </sub>)
+>#####Bankfull Depth Max
+>Max(bankfull depth)
+>#####Thalweg Depth Avg
+>Average(thalweg depth <sub>1-*n* </sub>)
+>#####Thalweg Depth CV
+> StdDev(thalweg depth<sub>1-*n* </sub>) / Average(thalweg depth<sub>1-*n* </sub>)
+>#####Residual Pool Depth
+> Average<sub>Slow Water/Pool 1-*n* </sub>(downstream elevation - minimum elevation)
+
+### Width To Depth Ratios
+
+|Metric Name|Metric Short Name|Unit of Measure|Ecological Concern|Engine
+|:---|:---|:---|:---|:---|
+|Wetted Width To Depth Ratio Avg|WetWDRat_Avg  |m	  |Channel Form|RBT|
+|Wetted Width To Depth Ratio CV|WetWDRat_CV |dimensionless  |Channel Form|RBT|
+|Bankfull Width To Depth Ratio Avg|BfWDRat_Avg    |m  |Channel Form|RBT|
+|Bankfull Width To Depth Ratio CV|BfWDRat_CV     |dimensionless	  |Channel Form|RBT|
+
+
+#### Protocol Years
+>2011-Present   
+
+#### Definitions
+>#####Wetted Width To Depth Ratio Avg
+>Average width to depth ratio of the wetted channel measured from cross-sections. Depths represent an average of 10 depths along each cross-section.
+>#####Wetted Width To Depth Ratio CV
+> Coefficient of Variation of width to depth ratios of the wetted channel measured from cross-sections. Depths represent an average of 10 depths along each cross-section.
+>#####Bankfull Width To Depth Ratio Avg
+>Average width to depth ratios of the bankfull channel measured from cross-sections. Depths represent an average of 10 depths along each cross-section.
+>#####Bankfull Width To Depth Ratio CV
+>Coefficient of Variation of width to depth ratios of the bankfull channel measured from cross-sections. Depths represent an average of 10 depths along each cross-section.
+
+#### Calculations
+>#####Wetted Width To Depth Ratio Avg
+>Average<sub>wetted cross-section 1-*n* </sub> ((cross-section width / Average(cross-section depth<sub>1-*n* </sub>)
+>#####Wetted Width To Depth Ratio CV
+>StdDev<sub>wetted cross-section 1-*n* </sub> ((cross-section width / Average(cross-section depth<sub>1-*n* </sub>)) / Average<sub>wetted cross-section 1-*n* </sub> ((cross-section width / Average(cross-section depth<sub>1-*n* </sub>))
+>#####Bankfull Width To Depth Ratio Avg
+>Average<sub>bankfull cross-section 1-*n* </sub> ((cross-section width / Average(cross-section depth<sub>1-*n* </sub>)
+>#####Bankfull Width To Depth Ratio CV
+>StdDev<sub>bankfull cross-section 1-*n* </sub> ((cross-section width / Average(cross-section depth<sub>1-*n* </sub>)) / Average<sub>bankfull cross-section 1-*n* </sub> ((cross-section width / Average(cross-section depth<sub>1-*n* </sub>))
+
 ----------
+
+### Metric Diagnostics
+		INSERT LINK TO PAGE W/ VARIANCE DECOMP RESULTS FOR ALL METRICS/YEARS
+### Metric Applications
+
+>Changes in channel width may be due to natural variation, human impacts, or both. Channel width is included in the calculation of water volume and bankfull volume. Channel width is used to describe the character and the geomorphic condition of a stream channel. Channel width is a variable that can be manipulated in stream rehabilitation projects. Measurements of bankfull width can be used to validate the prediction of width using hydraulic geometry relationships such as width and discharge, and the prediction width using drainage area as a covariate.
+
+>In conjunction with other geomorphic attributes of a channel, changes in depth can be used to assess natural or anthropogenic changes. Depth is multiplied by area to to calculate wetted and bankfull volumes at a site. The coefficient of variation of the thalweg depth has been used as a metric to describe the bedform complexity at a site. Depth is also used as a diagnostic of geomorphic character and condition when width is dived by it. Residual pool depth is calculated at sites monitored by other monitoring programs (i.e., PIBO, AREMP).
