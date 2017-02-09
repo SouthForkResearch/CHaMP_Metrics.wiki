@@ -2,7 +2,7 @@
 RIPARIAN COVER
 ---
 
-### Background/Rationale
+## Background/Rationale
 Riparian vegetation influences many aspects of a stream's hydrology and morphology that are important for salmonids. Riparian vegetation provides shade which in turn affects temperature and primary production (Figure 1). Naiman et al. (1992) indicated that in the Pacific Northwest 1%-3% of light makes it to headwater streams and increases to 10-25% in wider mid-order streams. Vegetation also acts as insulation and mediates heat gains and losses, which reduce lethal temperatures in the summer and anchor ice formation in the winter. Riparian vegetation stabilizes stream banks by binding soil particles together with their roots structures, and promotes the development of undercut banks. During high flows, grasses, sedges, rushes, and stems and branches increase roughness and dissipate energy, as well as protect and rebuild stream banks, allowing existing channels to become narrower and deeper. Vegetation can capture sediments and may also prevent mass wasting events (Naiman et al. 2005). The riparian zone also contributes organic nutrients through leaf litter and wood, thus regulating the influx of nutrients and the contribution of large wood to streams (Bisson et al. 1987).
 
 ![](http://i.imgur.com/TI3KjMj.jpg)
@@ -39,7 +39,7 @@ Riparian vegetation influences many aspects of a stream's hydrology and morpholo
 - duff or woody debris 
 - rock
 
-## Metrics
+### Metrics
 |Metric Name|Metric Short Name|Unit of Measure|Ecological Concern|Engine
 |:---|:---|:---|:---|:---|
 |Riparian Cover: Big Tree|RipCovBigTree   |Percent	  |Riparian Condition|Aux|
@@ -100,7 +100,7 @@ Average((coniferous + deciduous + broadleaf evergreen + dead woody)<sub>canopy l
 ---
 
 ## Metric/Method Changes
-		INSERT LINK TO PAGE WITH METRIC/METHOD CHANGES OVER TIME
+![](http://i.imgur.com/auedCwl.png)
 ## Metric Diagnostics
 		INSERT LINK TO PAGE W/ VARIANCE DECOMP RESULTS FOR ALL METRICS/YEARS
 ## Metric Application(s)

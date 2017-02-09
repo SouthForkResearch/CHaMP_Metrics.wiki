@@ -4,7 +4,7 @@ SUBSTRATE COMPOSITION
   
 
 
-### Background/Rationale
+## Background/Rationale
 The distribution and size of stream bed particles provides an indication of potential bed load and mobility, fish cover, and the quality and quantity of spawning areas (Kondolf 1997; Bunte and Abt 2001; Bryce et al. 2008). A diversity of substrate sizes  provides energy refugia for fish and macroinvertebrates while porous substrate and channel morphology interact to increase hyporheic exchange. Fine sediments can fill in interstitial spaces between gravel and cobble resulting in an armoring of the stream bottom that reduces exchange with the hyporheic zone, decreases the quality of spawning habitat which can lead to poor egg survival (Figure 1; Jensen et al. 2009), lower emergence rates (Reiser and White 1988), and can also reduce cover/interstitial spaces used by juvenile salmonids for overwintering (Cunjack 1996). In the Pacific Northwest, much of the stream habitat monitoring in salmon and steelhead bearing streams occurs in coarse gravel and cobble bed streams that inherently have a wide range of substrate particles sizes (Bunte and Abt 2001).
 
 

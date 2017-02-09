@@ -2,63 +2,82 @@
 FISH COVER
 ---
 
-
 ## Background/Rationale
 
-Fish cover provides refugia from water velocity, predators, competitors, and temperature.  Quantifying the types and distribution of fish cover allows assessments of interactions between channel morphology and structural attributes which are important to fish.  For example, Chinook prefer to spawn in riffles located near large wood cover rather than in riffles with similar substrate characteristics which lack cover. 
+Fish cover provides refugia from water velocity, predators, competitors, and temperature (Figure 1).  Quantifying the types and distribution of fish cover allows assessments of interactions between channel morphology and structural attributes which are important to fish.  For example, Chinook prefer to spawn in riffles located near large wood cover rather than in riffles with similar substrate characteristics which lack cover. 
+![](http://i.imgur.com/WmlX3Mk.png)
+**Figure 1.** Examples of aquatic and terrestrial vegetation and woody debris that provide cover for fish.
 
 ## Methods
 
-Estimate the type and total area of cover available to fish within each channel unit. Fish cover is defined as the proportion of the wetted channel unit area that provides refuge to salmonids.
+>The total area of cover available to fish is estimated within each channel unit. Fish cover is defined as the proportion of the wetted channel unit area that provides refuge to salmonids. Estimates are made for each fish cover element listed below:
+>
+>- Woody debris   
+>- Overhanging vegetation and live tree roots   
+>- Aquatic vegetation   
+>- Artificial structures   
+>- Percent area with no fish cover   
 
-The proportion of the wetted surface area within each channel unit that is covered by each of the fish cover elements listed below is recorded.   
-- Woody   
-- Overhanging vegetation and live tree roots   
-- Aquatic vegetation   
-- Artificial structures   
-- Percent area with no fish cover   
+>All fish cover elements must be within the wetted channel or ≤1 m above the water's surface. Estimates are rounded to the nearest 5%. 
 
-All fish cover elements must be within the wetted channel or ≤ 1 m above the water's surface.  
-
-Estimates are rounded to the nearest 5%. 
-
-The sum of all fish cover elements should be at least 100%.  If fish cover of different categories overlaps, count overlapping areas twice, resulting in a total percentage > 100%. 
+>The sum of all fish cover elements should be at least 100%.  If fish cover of different categories overlaps, overlapping areas are counted twice, resulting in a total percentage >100%. 
 
 
 ## Metrics
 
-### Fish Cover
-#####- Fish Cover: LW (FishCovLW)   
-Percent of wetted area that has woody debris as fish cover. (large is a bit of a misnomer, no size restriction...)
+|Metric Name|Metric Short Name|Unit of Measure|Ecological Concern|Engine
+|:---|:---|:---|:---|:---|
+|Fish Cover: LW|FishCovLW   |Percent	  |Structural Complexity|Aux+RBT|
+|Fish Cover: Terrestrial Vegetation|FishCovTVeg |Percent	  |Structural Complexity|Aux+RBT|
+|Fish Cover: Artificial|FishCovArt   |Percent	  |Structural Complexity|Aux+RBT|
+|Fish Cover: Aquatic Vegetation|FishCovAqVeg|Percent |Structural Complexity|Aux+RBT|
+|Fish Cover: None|FishCovNone|Percent |Structural Complexity|Aux+RBT|
+|Fish Cover: Total|FishCovTotal|Percent |Structural Complexity|Aux+RBT|
 
-#####- Fish Cover: Terrestrial Vegetation (FishCovTVeg)   
+
+#### Protocol Years
+>2011-Present
+#### Definitions
+>##### Fish Cover: LW  
+Percent of wetted area that has woody debris as fish cover. Note that there is no size restriction on woody debris.
+
+>##### Fish Cover: Terrestrial Vegetation  
 Percent of wetted area that has live terrestrial vegetation as fish cover.   
-#####- Fish Cover: Artificial (FishCovArt)   
-Percent of wetted area that has artificial structure as fish cover.
+>##### Fish Cover: Artificial  
+Percent of wetted area that has artificial structure as fish cover. Rip-rap and logs placed for restoration purposes are not included in this category.
 
-#####- Fish Cover: Aquatic Vegetation (FishCovAqVeg)   
+>##### Fish Cover: Aquatic Vegetation  
 Percent of wetted area that has aquatic vegetation as fish cover.   
 
-#####- Fish Cover: None (FishCovNone)   
+>##### Fish Cover: None  
 Percent of wetted area with no fish cover.
 
-#####- Fish Cover: Total (FishCovTotal)   
-Percent of wetted area with the following types of cover: aquatic vegetation, artificial, woody debris, and terrestrial vegetation.
+>##### Fish Cover: Total 
+Percent of wetted area with the following types of cover: woody debris, terrestrial vegetation, artivicial, and aquatic vegetation.
 
-- Fish Cover: Undercut? - (FishCovUcut) old! no!
+#- Fish Cover: Undercut? - (FishCovUcut) old! no!
+
+#### Calculations
+>##### Fish Cover: LW  
+Sum(Proportion of Woody Debris x Channel Unit Area)<sub>Channel Units 1-*n*</sub>
 
 
-**CMID** ????
+>##### Fish Cover: Terrestrial Vegetation  
+Sum(Proportion of Terrestrial Vegetation x Channel Unit Area)<sub>Channel Units 1-*n*</sub>
+   
+>##### Fish Cover: Artificial  
+Sum(Proportion of Artificial x Channel Unit Area)<sub>Channel Units 1-*n*</sub>
 
-**Protocol Years:** 2011-Present  
-				
-**Engine:** 
-RBT + Aux
+>##### Fish Cover: Aquatic Vegetation  
+Sum(Proportion of Aquatic Vegetation x Channel Unit Area)<sub>Channel Units 1-*n*</sub>   
 
-**Unit of Measure:** Percentage
+>##### Fish Cover: None  
+Sum(Proportion of No Fish Cover x Channel Unit Area)<sub>Channel Units 1-*n*</sub>
 
-**Ecological Concern:** Structural complexity
+>##### Fish Cover: Total 
+Sum(Sum(Proportion of Woody Debris x Channel Unit Area)<sub>Channel Units 1-*n*</sub>) + (Sum(Proportion of Terrestrial Vegetation x Channel Unit Area)<sub>Channel Units 1-*n*</sub>) + (Sum(Proportion of Artificial x Channel Unit Area)<sub>Channel Units 1-*n*</sub>) + (Sum(Proportion of Aquatic Vegetation x Channel Unit Area)<sub>Channel Units 1-*n*</sub>))
 
+Percent of wetted area with the following types of cover: woody debris, terrestrial vegetation, artivicial, and aquatic vegetation.
 **Calculation:**
 Percent of fish cover in a channel unit * (channel unit's area / wetted area of the site), is calculated for each channel unit, then summed for the site
 

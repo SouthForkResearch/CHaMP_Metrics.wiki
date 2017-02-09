@@ -3,10 +3,10 @@ CHANNEL UNITS
 ---
   
 
-### Background/Rationale  
+## Background/Rationale  
 Channel units provide the finest scale of resolution for which data is collected with the CHaMP protocol. The identification and delineation of channel units allows for summarizing habitat types important for fish at different life stages.
 
-### Methods
+## Methods
 >Channel units are classified using a two-tiered hierarchical system (modified from Hawkins et al., 1993). Tier I units are distinguished by gradient, bedform, relative stream velocity/flow, and/or turbulence and include four classes: Fast Water Turbulent, Fast Water Non-Turbulent, Slow Water/Pool, and Small Side Channels. Tier I Fast Water Turbulent and Slow Water/Pool units are further subdivided into Tier II subclasses.
 ![](http://i.imgur.com/8FrMuGO.png)
 **Figure 1.** Characteristics defining Tier I channel unit types and dichotomous key outlining two-tiered hierarchical classification.
@@ -28,7 +28,7 @@ Channel units provide the finest scale of resolution for which data is collected
 >![Channel Unit Image](http://i.imgur.com/U1rZnkI.jpg)
 <span style="color:black;font-family:Calibri lite;font-size:14;"> **Figure 2.** Channel Unit boundaries delineated at a site are surveyed and transferred to the topographic survey during post-processing where channel unit metrics can be calculated.
 
-### Metrics
+## Metrics
 #### Tier I Channel Unit Frequencies
 
 |Metric Name|Metric Short Name|Unit of Measure|Ecological Concern|Engine
@@ -104,18 +104,18 @@ Channel units provide the finest scale of resolution for which data is collected
 >Average of (pool max depth - pool tail (exit) depth) for all Slow Water/Pool units 
 
 ----------
-### Metric/Method Changes
+## Metric/Method Changes
 >Metric/Method Change History page.
-### Metric Reliability
+## Metric Reliability
 >Link to Variance Decomposition/Repeat Survey Results.
-### References
+## References
 >Hawkins, C.P., Kershner, J.L., Bisson, P.A., et al., 1993. A hierarchical approach to classifying stream habitat features. Fisheries 18, 3–12.  
 
 
 ![](http://i.imgur.com/W2qTSYn.jpg)
 **Figure 3.** Examples of different Tier I and II channel unit types.
 
-### Applicability Example
+## Applicability Example
 >Floodplain connectivity and instream channel complexity have been identified as Ecological Concerns limiting steelhead and Spring Chinook populations in the Tucannon River basin. To address this Ecological Concern, two types of restoration actions have been implemented within the basin; levee removal and large wood placement.
 
 >Within Project Area 26 on the mainstem Tucannon River, a levee was removed in 2011 to improve floodplain connectivity and large wood structures were installed in 2012 to increase channel complexity. CHaMP surveys were completed before restoration implementation in both 2011 and 2012 and have been done in each subsequent year since implementation at site CBW05583-203211.
