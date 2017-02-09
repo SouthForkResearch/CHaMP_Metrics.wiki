@@ -6,7 +6,7 @@
   * [Discharge](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/discharge)
   * [Temperature](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Large Wood)
   * [Macroinvertebrate Drift](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/MacroDrift)
-  * [Solar Input](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Large Wood)
+  * [Solar Input](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/SolarIAccess)
 * Site Shape
   * [Gradient and Sinuosity](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/GradientandSinuosity)
   * [Areas and Volumes](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Areas__Volumes)
