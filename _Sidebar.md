@@ -20,6 +20,6 @@
 * [Large Wood](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Large Wood)
 
 * Habitat Capacity
-    * [Habitat Suitability Indices](https://github.com/SouthForkResearch/gnat/wiki/Calculate-Stream-Order)
+    * [Habitat Suitability Indices](https://github.com/SouthForkResearch/gnat/wiki/HSI)
     * [Energetic Capacity](https://github.com/SouthForkResearch/gnat/wiki/Calculate-Stream-Order)
 * Geomorphic Change Detection (GCD)
