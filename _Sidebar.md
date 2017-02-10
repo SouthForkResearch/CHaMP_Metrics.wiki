@@ -6,7 +6,7 @@
   * [Discharge](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/discharge)
   * [Temperature](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Large Wood)
   * [Macroinvertebrate Drift](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/MacroDrift)
-  * [Solar Input](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Large Wood)
+  * [Solar Input](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/SolarAccess)
 * Site Shape
   * [Gradient and Sinuosity](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/GradientandSinuosity)
   * [Areas and Volumes](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Areas__Volumes)
@@ -20,6 +20,8 @@
 * [Large Wood](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Large Wood)
 
 * Habitat Capacity
-    * [Habitat Suitability Indices](https://github.com/SouthForkResearch/gnat/wiki/HSI)
+    * [Habitat Suitability Indices](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/HSI)
+      * [Habitat Suitability Curves](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/HSMSuitabilityCurves)
+      * [Habitat Suitability Model Data Prep](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/HSMDataPreparation)
     * [Energetic Capacity](https://github.com/SouthForkResearch/gnat/wiki/Calculate-Stream-Order)
 * Geomorphic Change Detection (GCD)
