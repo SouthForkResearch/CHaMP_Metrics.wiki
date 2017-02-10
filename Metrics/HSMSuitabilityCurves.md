@@ -1,8 +1,7 @@
 ---
-title: HABITAT SUITABILITY MODELS
-section: Habitat Suitability Curves
+HABITAT SUITABILITY CURVES
 ---
-## Metric Category: <span style="color:black;lite;font-size: 28;">Habitat Suitability Models</span>
+
 ##HSM Overview
 Habitat Suitability Models provide a model of habitat quality and quantity for species (Chinook salmon, steelhead) based on specific life-stages (i.e., juvenile rearing, spawning). The quality of habitat is characterized by applying species and life-stage specific suitability curves from abiotic variables such as depth, velocity, and substrate.
 

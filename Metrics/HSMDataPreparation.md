@@ -1,7 +1,7 @@
 ---
-title: HABITAT SUITABILITY MODELS
+HABITAT SUITABILITY MODELS
 ---
-## <span style="color:black;lite;font-size: 28;">Preparing CHaMP Data For Running HSMs</span>
+##Preparing CHaMP Data For Running HSMs
 ##Overview
 Before running Habitat Suitability Models in the HSM Software (http://habitat.northarrowresearch.com/), there are a number of steps that need to be taken in order to prepare your input data. This page provides guidance on those steps.
 

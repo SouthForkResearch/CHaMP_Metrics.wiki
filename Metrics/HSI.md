@@ -30,44 +30,36 @@ Habitat Suitability Models provide a model of habitat quality and quantity for s
 
 ##Metrics
 
-|CMID |Metric Name                 |Metric Short Name|Unit of Measure|Ecological Concern|Engine |
-|---- |--------------------------  |-----------------|---------------|------ |
-|???? |Weighted Usable Area             |WUA     |m<sup>2</sup>	          |?|?|
-|???? |Normalized Weighted Usable Area  |NWUA    |Unitless	              |?|?|
 
-###Weighted Usable Area
+|Metric Name|Metric Short Name|Unit of Measure|Ecological Concern|Engine
+|:---|:---|:---|:---|:---|
+|Weighted Usable Area|WUA    |m<sup>2</sup>		  |Habitat Quantity|HSM Software|
+|Normalized Weighted Usable Area|NWUA     |Unitless	  |Habitat Quantity|HSM Software|
+
 #### Protocol Years: 
 >2011-Present (Accessible through Habitat Modeling Software) 
 
-
-**Definition:**
-		
+#### Definitions
+>#####Weighted Usable Area
 > Total sum of stream area having preferable habitat conditions based on abiotic variables.
+>#####Normalized Weighted Usable Area
+> Normalized area of the stream having preferable habitat conditions based on abiotic variables.
 
-**Calculation:**
+#### Calculations
+>#####Weighted Usable Area
+>WUA = sum(HSIi * Area)
+>#####Normalized Weighted Usable Area
 >WUA = sum(HSIi * Area)
 
 
-###Normalized Weighted Usable Area (NWUA)
-#### Protocol Years: 
->2011-Present (Accessible through Workbench)
-
-**Definition:**
-		
-> Normalized area of the stream having preferable habitat conditions based on abiotic variables.
-
-**Calculation:**
->NWUA = WUA / wetted area
-
-
 ##References
-Maret TR, Hortness JE, and Ott DS. 2006. Instream flow characterization of upper Salmon River Basin streams, central Idaho, 2005: US Geological survey Scientific Investigations Report 2006-5230, 110 p.
+>Maret TR, Hortness JE, and Ott DS. 2006. Instream flow characterization of upper Salmon River Basin streams, central Idaho, 2005: US Geological survey Scientific Investigations Report 2006-5230, 110 p.
 
-Raleigh RF, Miller WJ, and Nelson PC. 1986. Habitat suitability index models and instream flow suitability curves: Chinook salmon. US Fish and Wildlife Service. Biological Report 82(10.122). 64 pp.
+>Raleigh RF, Miller WJ, and Nelson PC. 1986. Habitat suitability index models and instream flow suitability curves: Chinook salmon. US Fish and Wildlife Service. Biological Report 82(10.122). 64 pp.
 
-![](http://i.imgur.com/uZwHf3A.jpg)
+>![](http://i.imgur.com/uZwHf3A.jpg)
 
-<span style="color:black;font-family:Calibri lite;font-size:14;"> **Figure 2.** Examples of abiotic inputs, Habitat Suitability Curves, HSC outputs, and final HSI results for steelhead spawners at CHaMP site CBW05583-481459 on the mainstem Tucannon River.
+><span style="color:black;font-family:Calibri lite;font-size:14;"> **Figure 2.** Examples of abiotic inputs, Habitat Suitability Curves, HSC outputs, and final HSI results for steelhead spawners at CHaMP site CBW05583-481459 on the mainstem Tucannon River.
 
 ##Applicability Example
 >Reduction in channel complexity due to a lack of large woody debris has been identified as an Ecological Concern limiting steelhead production in the Asotin Creek watershed. To address this Ecological Concern, an implementation strategy of installing Post Assisted Log Structures (PALS) in tributaries of Asotin Creek (South Fork Asotin, North Fork Asotin, and Charley Creeks) was conducted from 2012-2014. These structures are designed to increase channel complexity by disrupting flow paths and creating constriction forced pools, eddies, and bars (Figure 3).
@@ -82,5 +74,5 @@ Raleigh RF, Miller WJ, and Nelson PC. 1986. Habitat suitability index models and
 >![](http://i.imgur.com/xdfCOPd.jpg)
 <span style="color:black;font-family:Calibri lite;font-size:14;"> **Figure 3.** Change in Normalized Weighted Usable Area at CHaMP site ASW00001-SF-F3 P3BR after PALS installation.
 
-![](http://i.imgur.com/tsOaT6j.jpg)
+>![](http://i.imgur.com/tsOaT6j.jpg)
 <span style="color:black;font-family:Calibri lite;font-size:14;"> **Figure 4.** Differences in HSI values between pre-treatment (2012) and post PALS installation (2015) at CHaMP site ASW00001-SF-F3 P3BR.

@@ -11,54 +11,79 @@ LARGE WOOD
 **Figure 1.** Chinook salmon redd located upstream of LWD placed for restoration.  Senter and Pasternack (2010) found that Chinook prefer to spawn in riffles located near large wood cover rather than in riffles with similar substrate characteristics but without cover.
 
 ## Methods
->All qualifying pieces of Large Woody Debris (LWD) within the site are tabulated and categorized as either 'wetted' or 'bankfull'.  In order to qualify, a LWD piece must be within the bankfull channel and meet size criteria.  Qualifying pieces are > 0.10 m in diameter and > 1.0 m in length.  A portion of the main stem or root extending into the bankfull channel must be > 0.10 m diameter.  Pieces that have a portion of the main stem or root > 0.10 m diameter extending into the wetted channel are categorized as 'wetted'.
-
+>All qualifying pieces of Large Woody Debris (LWD) within the site are tabulated and categorized as either:
+>
+>- 'wetted' (within the wetted channel) or
+>- 'dry' (within the bankfull channel but not within the wetted channel).
+>
+>  In order to qualify, a LWD piece must be within the bankfull channel and meet the following the size criteria:
+>  
+>  -  >0.10m in diameter and
+>  - >1.0 m in length
+>  
+>    A portion of the main stem or root extending into the bankfull channel must be > 0.10 m diameter.  Pieces that have a portion of the main stem or root > 0.10 m diameter extending into the wetted channel are categorized as 'wetted'. LWD is quantified within each channel unit. The diameter and length of each piece is either measured or estimated.
 
 
 ## Metrics
-
-
 ### Large Wood Frequency
-- Wetted Large Wood Frequency per 100m (LWFreq_Wet)
-- Bankfull Large Wood Frequency per 100 m (LWFreq_Bf)
+
+|Metric Name|Metric Short Name|Unit of Measure|Ecological Concern|Engine
+|:---|:---|:---|:---|:---|
+|Large Wood Frequency: Wetted|LWFreq_Wet|Count/100m	|Structural Complexity|Aux+RBT|
+|Large Wood Frequency: Bankfull|LWFreq_Bf  |Count/100m	|Structural Complexity|Aux+RBT|
 
 
-**CMID** ????
 
-**Protocol Years:** 2011-Present  
-				
-**Engine:** 
-RBT + Aux
+#### Protocol Years
+>2011-Present
+>
+#### Definitions
+>#####Large Wood Frequency: Wetted
+>Number of large wood pieces per 100 meters within the wetted channel.
+>#####Large Wood Frequency: Bankfull
+>Number of large wood pieces per 100 meters within the bankfull channel.
 
-**Unit of Measure:** Count/100m
-
-**Ecological Concern:** Structural complexity
-
-**Calculation:**
-The number of 'bankfull' or 'wetted' qualifying large wood pieces is divided by the site’s wetted length, and multiplied by 100, resulting in the number of pieces per 100m.
-
----
+#### Calculations
+>#####Large Wood Frequency: Wetted
+>(Count wetted LWD / Wetted Site Length) * 100.
+>#####Large Wood Frequency: Bankfull
+>((Count bankfull LWD) + (Count wetted LWD)) / Wetted Site Length) * 100.
 
 ### Large Wood Volume
-- Volume of Large Wood in the Wetted Channel (LWVol_Wet)   
-- Volume of Large Wood in the Bankfull Channel (LWVol_Bf)   
-- Volume of Wetted Large Wood in Slow Water Channel Units (LWVol_WetSlow)  
-- Volume of Bankfull Large Wood in Slow Water Channel Units (LWVol_BfSlow)
-- Volume of Wetted Large Wood in Fast Turbulent Channel Units (LWVol_WetFstTurb)  
-- Volume of Bankfull Large Wood in Fast Turbulent Channel Units (LWVol_BfFstTurb)  
-- Volume of Wetted Large Wood in Fast  Non Turbulent Channel Units (LWVol_WetFstNT)  
-- Volume of Bankfull Large Wood in Fast  Non Turbulent Channel Units (LWVol_BfFstNT)
 
-**CMID** ????
+|Metric Name|Metric Short Name|Unit of Measure|Ecological Concern|Engine
+|:---|:---|:---|:---|:---|
+|Large Wood Volume: Wetted|LWVol_Wet|m<sup>3</sup>|Structural Complexity|Aux+RBT|
+|Large Wood Volume: Bankfull|LWVol_Bf |m<sup>3</sup>|Structural Complexity|Aux+RBT|
+|Large Wood Volume: Wetted Slow Water|LWVol_WetSlow|m<sup>3</sup>|Structural Complexity|Aux+RBT|
+|Large Wood Volume: Bankfull Slow Water|LWVol_BfSlow |m<sup>3</sup>|Structural Complexity|Aux+RBT|
+|Large Wood Volume: Wetted Fast Turbulent|LWVol_WetFstTurb|m<sup>3</sup>|Structural Complexity|Aux+RBT|
+|Large Wood Volume: Bankfull Fast Turbulent|LWVol_BfFstTurb  |m<sup>3</sup>|Structural Complexity|Aux+RBT|
+|Large Wood Volume: Wetted Fast NonTurbulent|LWVol_WetFstNT|m<sup>3</sup>|Structural Complexity|Aux+RBT|
+|Large Wood Volume: Wetted Fast NonTurbulent|BfVol_WetFstNT  |m<sup>3</sup>|Structural Complexity|Aux+RBT|
 
-**Protocol Years:** 2011-Present  
-				
-**Engine:** 
-RBT + Aux
+#### Protocol Years
+>2011-Present
+>
+#### Definitions
+>#####Large Wood Volume: Wetted
+>Sum(diameter x length)<sub>wetted LWD 1-*n* </sub>
+>#####Large Wood Volume: Bankfull
+>Sum(diameter x length)<sub>wetted LWD 1-*n* </sub>) + Sum(diameter x length)<sub>bankfull LWD 1-*n* </sub>
+>#####Large Wood Volume: Wetted Slow Water
+>Sum(diameter x length)<sub>wetted LWD 1-*n* </sub> within Slow Water/Pool channel units
+>#####Large Wood Volume: Bankfull Slow Water
+>Total volume of large wood pieces  within the bankfull channel and Slow Water/Pool channel units.
+>#####Large Wood Volume: Wetted Fast Turbulent
+>Total volume of large wood pieces  within the wetted channel and Fast Turbulent channel units.
+>#####Large Wood Volume: Bankfull Fast Turbulent
+>Total volume of large wood pieces  within the bankfull channel and Fast Turbulent channel units.
+>#####Large Wood Volume: Wetted Fast NonTurbulent
+>Total volume of large wood pieces  within the wetted channel and Fast NonTurbulent channel units.
+>#####Large Wood Volume: Bankfull Fast NonTurbulent
+>Total volume of large wood pieces  within the bankfull channel and Fast NonTurbulent channel units.
 
-**Unit of Measure:** cubic meters
 
-**Ecological Concern:** Structural complexity
 
 **Calculation:**   
 The volume of each LW piece is calculated, and summed for the areas of interest.
