@@ -21,5 +21,7 @@
 
 * Habitat Capacity
     * [Habitat Suitability Indices](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/HSI)
+      * [Habitat Suitability Curves](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/HSMSuitabilityCurves)
+      * [Habitat Suitability Model Data Prep](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/HSMDataPreparation)
     * [Energetic Capacity](https://github.com/SouthForkResearch/gnat/wiki/Calculate-Stream-Order)
 * Geomorphic Change Detection (GCD)
