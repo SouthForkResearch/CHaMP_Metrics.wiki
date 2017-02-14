@@ -23,8 +23,10 @@ LARGE WOOD
 
 >![](http://i.imgur.com/8TN7bob.png)
 >**Figure 2.** Cross-section view depicting LWD wet/dry scenarios for qualifying pieces. Grey pieces are classified “wet” and light grey pieces “dry”. Panel A) LWD piece on left is “dry” because the portion of the main stem touching the water is < 10 cm. LWD piece on right is “wet” because a root ≥ 10 cm diameter touches the water. Panel B) Note that “dry” pieces above the bankfull elevation but within the bankfull prism are supported by other LWD pieces and are counted.
->
+
+
 ## Metrics
+
 ### Large Wood Frequency
 
 |Metric Name|Metric Short Name|Unit of Measure|Ecological Concern|Engine
@@ -36,7 +38,8 @@ LARGE WOOD
 
 #### Protocol Years
 >2011-Present
->
+
+
 #### Definitions
 >#####Large Wood Frequency: Wetted
 >Number of large wood pieces per 100 meters within the wetted channel.
@@ -64,7 +67,8 @@ LARGE WOOD
 
 #### Protocol Years
 >2011-Present
->
+
+
 #### Definitions
 >#####Large Wood Volume: Wetted
 >Total volume of  large wood pieces  within the wetted channel.
@@ -82,7 +86,8 @@ Total volume of large wood pieces  within the wetted channel and Slow Water/Pool
 >Total volume of large wood pieces  within the wetted channel and Fast NonTurbulent channel units.
 >#####Large Wood Volume: Bankfull Fast NonTurbulent
 >Total volume of large wood pieces  within the bankfull channel and Fast NonTurbulent channel units.
->
+
+
 #### Calculations
 >#####Large Wood Volume: Wetted
 >Sum(diameter x length)<sub>wetted LWD 1-*n* </sub>
