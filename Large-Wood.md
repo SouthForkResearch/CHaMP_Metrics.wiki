@@ -17,8 +17,8 @@ Large Woody Debris (LWD) is an important component of quality habitat, especiall
 >  In order to qualify, a LWD piece must be within the bankfull channel and meet the following the size criteria:
 >  
 >  -  >0.10m in diameter and
->  - >1.0 m in length
->  
+>  -  >1.0 m in length
+
 >    A portion of the main stem or root extending into the bankfull channel must be > 0.10 m diameter.  Pieces that have a portion of the main stem or root > 0.10 m diameter extending into the wetted channel are categorized as 'wet' (Figure 2). LWD is quantified within each channel unit. The diameter and length of each piece is either measured or estimated.
 
 >![](http://i.imgur.com/8TN7bob.png)
