@@ -109,7 +109,7 @@ Total volume of large wood pieces  within the wetted channel and Slow Water/Pool
 ---
 
 ## Metric/Method Changes
-		
+	* [Large Wood](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/LWD_ProtocolChanges)	
 ## Metric Diagnostics
 		INSERT LINK TO PAGE W/ VARIANCE DECOMP RESULTS FOR ALL METRICS/YEARS
 ## Metric Application(s)
