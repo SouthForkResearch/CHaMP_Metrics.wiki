@@ -2,8 +2,6 @@
 LARGE WOOD
 ---
 
-### Large Wood Frequencies & Volumes
-
 ## Background/Rationale
 >Large Woody Debris (LWD) is an important component of quality habitat, especially for small streams.  It provides refuge from predators and high flows for many species and life histories of fish.  LWD is also associated with increased pools and slack water habitats that are beneficial to fish.   Additionally, LWD promotes greater channel complexity, being associated with increased diversity of: depths, velocities, and substrate composition.  Placing LWD is a common restoration practice.  Monitoring changes in the amount and position of LWD, and the resultant changes in habitat is important for evaluating the value of LWD, and the effectiveness of restoration activities.
 
@@ -13,7 +11,7 @@ LARGE WOOD
 ## Methods
 >All qualifying pieces of Large Woody Debris (LWD) within the site are tabulated and categorized as either:
 >
->- 'wetted' (within the wetted channel) or
+>- 'wet' (within the wetted channel) or
 >- 'dry' (within the bankfull channel but not within the wetted channel).
 >
 >  In order to qualify, a LWD piece must be within the bankfull channel and meet the following the size criteria:
@@ -21,9 +19,11 @@ LARGE WOOD
 >  -  >0.10m in diameter and
 >  - >1.0 m in length
 >  
->    A portion of the main stem or root extending into the bankfull channel must be > 0.10 m diameter.  Pieces that have a portion of the main stem or root > 0.10 m diameter extending into the wetted channel are categorized as 'wetted'. LWD is quantified within each channel unit. The diameter and length of each piece is either measured or estimated.
+>    A portion of the main stem or root extending into the bankfull channel must be > 0.10 m diameter.  Pieces that have a portion of the main stem or root > 0.10 m diameter extending into the wetted channel are categorized as 'wet' (Figure 2). LWD is quantified within each channel unit. The diameter and length of each piece is either measured or estimated.
 
-
+>![](http://i.imgur.com/8TN7bob.png)
+>**Figure 2.** Cross-section view depicting LWD wet/dry scenarios for qualifying pieces. Grey pieces are classified “wet” and light grey pieces “dry”. Panel A) LWD piece on left is “dry” because the portion of the main stem touching the water is < 10 cm. LWD piece on right is “wet” because a root ≥ 10 cm diameter touches the water. Panel B) Note that “dry” pieces above the bankfull elevation but within the bankfull prism are supported by other LWD pieces and are counted.
+>
 ## Metrics
 ### Large Wood Frequency
 
@@ -67,11 +67,11 @@ LARGE WOOD
 >
 #### Definitions
 >#####Large Wood Volume: Wetted
->Sum(diameter x length)<sub>wetted LWD 1-*n* </sub>
+>Total volume of  large wood pieces  within the wetted channel.
 >#####Large Wood Volume: Bankfull
->Sum(diameter x length)<sub>wetted LWD 1-*n* </sub>) + Sum(diameter x length)<sub>bankfull LWD 1-*n* </sub>
+>Total volume of  large wood pieces  within the bankfull channel.
 >#####Large Wood Volume: Wetted Slow Water
->Sum(diameter x length)<sub>wetted LWD 1-*n* </sub> within Slow Water/Pool channel units
+Total volume of large wood pieces  within the wetted channel and Slow Water/Pool channel units.
 >#####Large Wood Volume: Bankfull Slow Water
 >Total volume of large wood pieces  within the bankfull channel and Slow Water/Pool channel units.
 >#####Large Wood Volume: Wetted Fast Turbulent
@@ -82,16 +82,29 @@ LARGE WOOD
 >Total volume of large wood pieces  within the wetted channel and Fast NonTurbulent channel units.
 >#####Large Wood Volume: Bankfull Fast NonTurbulent
 >Total volume of large wood pieces  within the bankfull channel and Fast NonTurbulent channel units.
-
-
-
-**Calculation:**   
-The volume of each LW piece is calculated, and summed for the areas of interest.
+>
+#### Calculations
+>#####Large Wood Volume: Wetted
+>Sum(diameter x length)<sub>wetted LWD 1-*n* </sub>
+>#####Large Wood Volume: Bankfull
+>Sum(diameter x length)<sub>wetted LWD 1-*n* </sub>) + Sum(diameter x length)<sub>bankfull LWD 1-*n* </sub>
+>#####Large Wood Volume: Wetted Slow Water
+>Sum(diameter x length)<sub>wetted LWD 1-*n* </sub> within Slow Water/Pool channel units
+>#####Large Wood Volume: Bankfull Slow Water
+>Sum(diameter x length)<sub>wetted LWD 1-*n* </sub>) + Sum(diameter x length)<sub>bankfull LWD 1-*n* </sub> within Slow Water/Pool channel units
+>#####Large Wood Volume: Wetted Fast Turbulent
+>Sum(diameter x length)<sub>wetted LWD 1-*n* </sub> within Fast Water Turbulent channel units
+>#####Large Wood Volume: Bankfull Fast Turbulent
+>Sum(diameter x length)<sub>wetted LWD 1-*n* </sub>) + Sum(diameter x length)<sub>bankfull LWD 1-*n* </sub> within Fast Water Turbulent channel units
+>#####Large Wood Volume: Wetted Fast NonTurbulent
+>Sum(diameter x length)<sub>wetted LWD 1-*n* </sub> within Fast Water Non-Turbulent channel units
+>#####Large Wood Volume: Bankfull Fast NonTurbulent
+>Sum(diameter x length)<sub>wetted LWD 1-*n* </sub>) + Sum(diameter x length)<sub>bankfull LWD 1-*n* </sub> within Fast Water Non-Turbulent channel units
 
 ---
 
 ## Metric/Method Changes
-		INSERT LINK TO PAGE WITH METRIC/METHOD CHANGES OVER TIME
+		
 ## Metric Diagnostics
 		INSERT LINK TO PAGE W/ VARIANCE DECOMP RESULTS FOR ALL METRICS/YEARS
 ## Metric Application(s)
