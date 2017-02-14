@@ -110,10 +110,13 @@ Total volume of large wood pieces  within the wetted channel and Slow Water/Pool
 
 ## Metric/Method Changes
 * [Large Wood](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/LWD_ProtocolChanges)	
+
 ## Metric Diagnostics
 		INSERT LINK TO PAGE W/ VARIANCE DECOMP RESULTS FOR ALL METRICS/YEARS
+
 ## Metric Application(s)
 		Describe model inputs or how data can be used
+
 ## References
 >Bisson, P. A., R. E. Bilby, M. D. Bryant, C. A. Dolloff, G. B. Grette, R. A. House, M. L. Murphy, K. V. Koski, and J. R. Sedell. 1987. Large woody debris in forested streams in the Pacific Northwest: past, present, and future. Pages 143-190 in E.O. Salo and T.W. Cundy (eds.) Streamside management: forestry and fishery interactions. Contribution No. 57. Institute of Forest Resources, University of Washington, Seattle.
 
