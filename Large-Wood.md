@@ -3,7 +3,7 @@ LARGE WOOD
 ---
 
 ## Background/Rationale
->Large Woody Debris (LWD) is an important component of quality habitat, especially for small streams.  It provides refuge from predators and high flows for many species and life histories of fish.  LWD is also associated with increased pools and slack water habitats that are beneficial to fish.   Additionally, LWD promotes greater channel complexity, being associated with increased diversity of: depths, velocities, and substrate composition.  Placing LWD is a common restoration practice.  Monitoring changes in the amount and position of LWD, and the resultant changes in habitat is important for evaluating the value of LWD, and the effectiveness of restoration activities.
+Large Woody Debris (LWD) is an important component of quality habitat, especially for small streams.  It provides refuge from predators and high flows for many species and life histories of fish.  LWD is also associated with increased pools and slack water habitats that are beneficial to fish.   Additionally, LWD promotes greater channel complexity, being associated with increased diversity of: depths, velocities, and substrate composition.  Placing LWD is a common restoration practice.  Monitoring changes in the amount and position of LWD, and the resultant changes in habitat is important for evaluating the value of LWD, and the effectiveness of restoration activities.
 
 ![](http://i.imgur.com/QDNFEWK.jpg)
 **Figure 1.** Chinook salmon redd located upstream of LWD placed for restoration.  Senter and Pasternack (2010) found that Chinook prefer to spawn in riffles located near large wood cover rather than in riffles with similar substrate characteristics but without cover.
