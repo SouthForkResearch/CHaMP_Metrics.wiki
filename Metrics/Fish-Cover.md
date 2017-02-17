@@ -9,7 +9,7 @@ Fish cover provides refugia from water velocity, predators, competitors, and tem
 **Figure 1.** Examples of aquatic and terrestrial vegetation and woody debris that provide cover for fish.
 
 ## Methods
-
+### Fish Cover
 >The total area of cover available to fish is estimated within each channel unit. Fish cover is defined as the proportion of the wetted channel unit area that provides refuge to salmonids. Estimates are made for each fish cover element listed below:
 >
 >- Woody debris   
@@ -22,9 +22,10 @@ Fish cover provides refugia from water velocity, predators, competitors, and tem
 
 >The sum of all fish cover elements should be at least 100%.  If fish cover of different categories overlaps, overlapping areas are counted twice, resulting in a total percentage >100%. 
 
+### Undercut Banks
 
 ## Metrics
-
+### Fish Cover
 |Metric Name|Metric Short Name|Unit of Measure|Ecological Concern|Engine
 |:---|:---|:---|:---|:---|
 |Fish Cover: LW|FishCovLW   |Percent	  |Structural Complexity|Aux+RBT|
@@ -77,11 +78,32 @@ Sum(Proportion of No Fish Cover x Channel Unit Area)<sub>Channel Units 1-*n*</su
 >##### Fish Cover: Total 
 Sum(Sum(Proportion of Woody Debris x Channel Unit Area)<sub>Channel Units 1-*n*</sub>) + (Sum(Proportion of Terrestrial Vegetation x Channel Unit Area)<sub>Channel Units 1-*n*</sub>) + (Sum(Proportion of Artificial x Channel Unit Area)<sub>Channel Units 1-*n*</sub>) + (Sum(Proportion of Aquatic Vegetation x Channel Unit Area)<sub>Channel Units 1-*n*</sub>))
 
-Percent of wetted area with the following types of cover: woody debris, terrestrial vegetation, artivicial, and aquatic vegetation.
-**Calculation:**
-Percent of fish cover in a channel unit * (channel unit's area / wetted area of the site), is calculated for each channel unit, then summed for the site
 
-insert example of this?
+### Undercut Banks
+|Metric Name|Metric Short Name|Unit of Measure|Ecological Concern|Engine
+|:---|:---|:---|:---|:---|
+|Percent Undercut by Area|UcutArea_Pct   |Percent	  |Structural Complexity|Aux+RBT|
+|Percent Undercut by Length|UcutLgth_Pct |Percent	  |Structural Complexity|Aux+RBT|
+|Total Undercut Area|Ucut_Area   |m<sup>2</sup>	  |Structural Complexity|Aux|
+
+
+#### Protocol Years
+>2012-Present
+#### Definitions
+>##### Percent Undercut by Area 
+The percent of the wetted channel area with undercut banks. 
+>##### Percent Undercut by Length 
+The percent of the wetted streambank length that is undercut.
+>##### Total Undercut Area 
+The total area of undercut banks.
+
+#### Calculations
+>##### Percent Undercut by Area 
+Sum(undercut length * average(undercut width<sub>at 25, 50, 75%</sub>)<sub>1-*n*</sub>) / Wetted Area) * 100
+>##### Percent Undercut by Length 
+Sum((undercut length)<sub>1-*n*</sub> / (Wetted Site Length * 2)) * 100
+>##### Total Undercut Area 
+Sum(undercut length * average(undercut width<sub>at 25, 50, 75%</sub>))<sub>1-*n*</sub>
 
 ---
 
