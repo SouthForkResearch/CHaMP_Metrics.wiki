@@ -10,7 +10,7 @@ Fish cover provides refugia from water velocity, predators, competitors, and tem
 
 ## Methods
 ### Fish Cover
->The total area of cover available to fish is estimated within each channel unit. Fish cover is defined as the proportion of the wetted channel unit area that provides refuge to salmonids. Estimates are made for each fish cover element listed below:
+>The total area of cover available to fish is estimated within each channel unit boundary. Fish cover is defined as the proportion of the wetted channel unit area that provides refuge to salmonids. Ocular estimates are made for each fish cover element listed below:
 >
 >- Woody debris   
 >- Overhanging vegetation and live tree roots   
@@ -20,9 +20,26 @@ Fish cover provides refugia from water velocity, predators, competitors, and tem
 
 >All fish cover elements must be within the wetted channel or ≤1 m above the water's surface. Estimates are rounded to the nearest 5%. 
 
->The sum of all fish cover elements should be at least 100%.  If fish cover of different categories overlaps, overlapping areas are counted twice, resulting in a total percentage >100%. 
+>The sum of all fish cover elements should be at least 100%.  If fish cover of different categories overlaps, overlapping areas are counted individually, resulting in a potential total percentage >100%. 
 
 ### Undercut Banks
+>Undercut banks are not included in the ocular estimates of fish cover but are measured separately within each channel unit.
+
+>Qualifying undercut banks:
+>
+>- Provide fish cover at the time of sampling   
+>- Have a width ≥ 20 cm   
+>- Are ≥ 1 m long, measured along the edge of water   
+>- Include undercuts with ceilings ≤ 1 m above the water surface (Figure 2)   
+
+>For each undercut identified in the field, the following measurements are collected:
+>- Undercut length   
+>- Undercut width at 3 points located at 25, 50, and 75% of the qualifying undercut length (Figure 2)
+>- Stream bank location (left/right bank or island) 
+>- Midpoint GPS coordinates of the undercut (Figure 2)
+>
+![](http://i.imgur.com/mQvMSW2.png)
+**Figure 2.** Measurement locations for undercut banks. A) Wetted width measurement location of a qualifying undercut bank (left bank). The right bank undercut has a cave-like feature, but it’s ceiling is > 1 m above the water’s surface; therefore it does not qualify as an undercut bank. B) Top down view depicting measurement location taken at each qualifying undercut.
 
 ## Metrics
 ### Fish Cover
@@ -55,8 +72,6 @@ Percent of wetted area with no fish cover.
 
 >##### Fish Cover: Total 
 Percent of wetted area with the following types of cover: woody debris, terrestrial vegetation, artivicial, and aquatic vegetation.
-
-#- Fish Cover: Undercut? - (FishCovUcut) old! no!
 
 #### Calculations
 >##### Fish Cover: LW  
@@ -108,7 +123,8 @@ Sum(undercut length * average(undercut width<sub>at 25, 50, 75%</sub>))<sub>1-*n
 ---
 
 ## Metric/Method Changes
-		INSERT LINK TO PAGE WITH METRIC/METHOD CHANGES OVER TIME
+>**Table 1.** Protocol changes to undercut bank measurement procedures.
+![](http://i.imgur.com/CH1IUZy.png)
 ## Metric Diagnostics
 		INSERT LINK TO PAGE W/ VARIANCE DECOMP RESULTS FOR ALL METRICS/YEARS
 ## Metric Application(s)
