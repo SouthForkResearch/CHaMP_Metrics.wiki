@@ -32,7 +32,7 @@ MACROINVERTEBRATE DRIFT
 
 >![](http://i.imgur.com/Zdf9npN.png)
 >**Figure 1.** View of active drift nets looking upstream. Avoid deploying drift nets side-by-side when possible.
->
+
 #####Step 3.  Deploy Drift Nets
 >Drift nets are oriented perpendicular to, and facing the stream flow and anchored in the stream channel between two pieces of rebar driven into the streambed roughly 25 cm apart.
     
@@ -42,7 +42,7 @@ MACROINVERTEBRATE DRIFT
  
 >![](http://i.imgur.com/U0KpgVE.png)
 >**Figure 2.** Prevent the bottom of the net from resting on the streambed by using 2 cm vertical spacers.  The depth of flow is measured from the water surface to the bottom of the net mouth.
->
+
 #####Step 4.  Measure and Record Data
 > For each drift net, the following information is measured:
 > 
@@ -53,7 +53,7 @@ MACROINVERTEBRATE DRIFT
 > - End depth
 > - End velocity
 > - Net width
->    
+
 #####Step 5.  Collect Drift Sample
 >After completing drift collection, the sample material retained in each net (invertebrates and organic matter) is transferred into jars and preserved with 95% ethanol (EtOH). Each jar is attributed with a label indicating Site ID, date, crew, and net number.
 
@@ -92,10 +92,10 @@ MACROINVERTEBRATE DRIFT
 > Macroinvertebrate drift provides an input into Net Rate of Energy Intake (NREI) models.
 > 
 ## References
-Filbert, R. B., and C. P. Hawkins.  1995.  Variation in condition of rainbow trout in relation to food, temperature, and individual length in the Green River, Utah.  Transactions of the American Fisheries Society 124:824-835.    
+>Filbert, R. B., and C. P. Hawkins.  1995.  Variation in condition of rainbow trout in relation to food, temperature, and individual length in the Green River, Utah.  Transactions of the American Fisheries Society 124:824-835.    
 
-Cada, G. F., J. M. Loar, and D. K. Cox.  1987.  Food and feeding preferences of rainbow and brown trout in southern Appalachian streams.  American Midland Naturalist 117(2):374385. 
+>Cada, G. F., J. M. Loar, and D. K. Cox.  1987.  Food and feeding preferences of rainbow and brown trout in southern Appalachian streams.  American Midland Naturalist 117(2):374385. 
 
-Romaniszyn, E. D., J. J. Hutchens, Jr, and B. J. Wallace.  2007.  Aquatic and terrestrial invertebrate drift in southern Appalachian Mountain streams: implications for trout food resources.  Freshwater Biology 52:1-11. 
+>Romaniszyn, E. D., J. J. Hutchens, Jr, and B. J. Wallace.  2007.  Aquatic and terrestrial invertebrate drift in southern Appalachian Mountain streams: implications for trout food resources.  Freshwater Biology 52:1-11. 
 
-Weber, N., N. Bouwes, and C. E. Jordan. 2014. Estimation of salmonid habitat growth potential through measurements of invertebrate food abundance and temperature. Canadian Journal of Fisheries and Aquatic Sciences 71:1158-1170.
+>Weber, N., N. Bouwes, and C. E. Jordan. 2014. Estimation of salmonid habitat growth potential through measurements of invertebrate food abundance and temperature. Canadian Journal of Fisheries and Aquatic Sciences 71:1158-1170.
