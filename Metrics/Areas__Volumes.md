@@ -15,6 +15,7 @@ Stage specific (low flow, bankfull) areas and volumes are used to quantify the a
 
 >![](http://i.imgur.com/v8CG0j1.png)
 > **Figure 1.** Wetted (A) and bankfull (B) extents are determined using surveyed edge of water and bankfull points in conjunction with the Detrended DEM.
+> 
 > To determine volume, edge of water and bankfull point elevations are interpolated within the wetted extent to produce a Water Surface Elevation DEM (Figure 2; WSEDEM). Topographic DEM elevations are subtracted from Water Surface DEM elevations to produce water depths. Site volume m<sup>3</sup>) is derived by multiplying each water depth raster cell by the cell area (0.01 m<sup>2</sup>) and summing it over the entire site.
 > 
 ![](http://i.imgur.com/I7TS1Lw.png)
