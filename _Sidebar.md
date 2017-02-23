@@ -4,7 +4,7 @@
 * Site Characteristics
   * [Water Chemistry](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/WaterChem)
   * [Discharge](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/discharge)
-  * [Temperature](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Large Wood)
+  * [Temperature](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Temperature)
   * [Macroinvertebrate Drift](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/MacroDrift)
   * [Solar Input](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/SolarAccess)
 * Site Shape
