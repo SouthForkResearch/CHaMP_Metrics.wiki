@@ -12,7 +12,7 @@ The presence of side channels is an indicator of Peripheral and Transitional Hab
 ## Methods
 >A side channel is separated from the main channel by an island.  Side channels and their associated islands are extremely diverse; consequently CHaMP utilizes a set of rules so that technicians can categorize and survey them in a repeatable manner.  A qualifying side channel must meet two criteria:
 
->1.Side channel must be separated from another channel by an island that is ≥ the bankfull elevation in height.
+>1. Side channel must be separated from another channel by an island that is ≥ the bankfull elevation in height.
 
 >- This island’s length must be ≥ the average bankfull width.  At small sites that are 120 m in length, an island must be ≥ 6 m long to qualify.
 
@@ -21,7 +21,7 @@ The presence of side channels is an indicator of Peripheral and Transitional Hab
 >- If a channel is separated from another channel by a bar (an island-type feature < bankfull elevation) or boulder, then consider the side channel part of the adjacent channel.
 
 
-> 2.Side channel must be located within the active bankfull channel.
+> 2. Side channel must be located within the active bankfull channel.
 Side channels within the active bankfull channel are subdivided into two categories:
 
 >- Large side channel: Has between 16% and 49% of the total site streamflow at either end.
@@ -30,10 +30,12 @@ Side channels within the active bankfull channel are subdivided into two categor
 
 >Non-qualifying side channels are located outside the active bankfull channel and are not included in the survey.
 
->![](http://i.imgur.com/iwzQWwZ.png)
-**Figure 1.** Example of large and small side channel delineations at CHaMP site CBW05583-481459 on the Tucannon River.
+>At a site, qualifying side channels are attributed with "size" designation (large or small; Figure 2) and a unique channel segment number. Channel units are delineated within each qualifying side channel. For large side channels, individual channel units (i.e., Slow Water/Pool, Fast Turbulent, etc.) are classified and delineated. For small side channels, the entire side channel is classified as a Small Side Channel unit.
 
-> Channel units are delineated within each qualifying side channel. For large side channels, individual channel units (i.e., Slow Water/Pool, Fast Turbulent, etc.) are classified and delineated. For small side channels, the entire side channel is classified as a Small Side Channel unit.
+>![](http://i.imgur.com/iwzQWwZ.png)
+**Figure 2.** Example of large and small side channel delineations at CHaMP site CBW05583-481459 on the Tucannon River.
+
+
  
 ## Metrics
 
