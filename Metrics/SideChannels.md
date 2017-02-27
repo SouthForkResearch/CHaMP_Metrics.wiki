@@ -30,7 +30,7 @@ Side channels within the active bankfull channel are subdivided into two categor
 
 >Non-qualifying side channels are located outside the active bankfull channel and are not included in the survey.
 
->At a site, qualifying side channels are attributed with "size" designation (large or small; Figure 2) and a unique channel segment number. Channel units are delineated within each qualifying side channel. For large side channels, individual channel units (i.e., Slow Water/Pool, Fast Turbulent, etc.) are classified and delineated. For small side channels, the entire side channel is classified as a Small Side Channel unit.
+>At a site, qualifying side channels are attributed with a "size" designation (large or small; Figure 2) and a unique channel segment number. Channel units are delineated within each qualifying side channel. For large side channels, individual channel units (i.e., Slow Water/Pool, Fast Turbulent, etc.) are classified and delineated. For small side channels, the entire side channel is classified as a Small Side Channel unit.
 
 >![](http://i.imgur.com/iwzQWwZ.png)
 **Figure 2.** Example of large and small side channel delineations at CHaMP site CBW05583-481459 on the Tucannon River.
