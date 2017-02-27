@@ -64,11 +64,13 @@ Side channels within the active bankfull channel are subdivided into two categor
 
 ## Metric/Method Changes
 > From 2011-2013, small side channels (<16%) were not classified as channel units. Therefore side channel metrics for these years to not incorporate Small Side Channel units in the calculation. Starting in 2014, Small Side Channels units were classified and delineated as part of the auxiliary and topographic surveys.
-> 
+
 ## Metric Diagnostics
 		INSERT LINK TO PAGE W/ VARIANCE DECOMP RESULTS FOR ALL METRICS/YEARS
+
 ## Metric Application(s)
 		Describe model inputs or how data can be used
+
 ## References
 >Beechie, T. J., E. M. Beamer, and L. Wasserman. 1994. Estimating coho salmon rearing habitat and smolt production losses in a large river basin, and implications for habitat restoration. North American Journal of Fisheries Management 14:797–811.
 
