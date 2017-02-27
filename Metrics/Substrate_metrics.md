@@ -135,6 +135,7 @@ The distribution and size of stream bed particles provides an indication of pote
 > #####Pebble Counts and Embeddedness
 > - From 2011-2012, 210 particles were measured. Starting in 2013, the number of measured particles was reduced to 110.
 > - In 2011, cobble embeddedness was estimated as the percentage of a cobbles surface surrounded by fine sediment. Starting in 2012, the measurements of percent buried and the percent of the buried portion surrounded by fines were added to reduce observer variability.
+
 > #####Pool Tail Fines
 > - In 2011, fines were measured in the first 10 scour and plunge pools in the main channel. Starting in 2012, fines were measured in the first 10 scour and plunge pools in both the main channel and large side channels. If there were <10 pools at a site, additional fines measurements were conducted in fast water non-turbulent channel units in main channel.
 
