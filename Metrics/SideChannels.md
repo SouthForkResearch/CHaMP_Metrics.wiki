@@ -12,21 +12,21 @@ The presence of side channels is an indicator of Peripheral and Transitional Hab
 ## Methods
 >A side channel is separated from the main channel by an island.  Side channels and their associated islands are extremely diverse; consequently CHaMP utilizes a set of rules so that technicians can categorize and survey them in a repeatable manner.  A qualifying side channel must meet two criteria:
 
->1. Side channel must be separated from another channel by an island that is ≥ the bankfull elevation in height.
+> 1. Side channel must be separated from another channel by an island that is ≥ the bankfull elevation in height.
 
->- This island’s length must be ≥ the average bankfull width.  At small sites that are 120 m in length, an island must be ≥ 6 m long to qualify.
+>  - This island’s length must be ≥ the average bankfull width.  At small sites that are 120 m in length, an island must be ≥ 6 m long to qualify.
 
->- If the island is shorter than the average bankfull width (or < 6 m at small sites), the channel is considered part of the adjacent channel.
+>  - If the island is shorter than the average bankfull width (or < 6 m at small sites), the channel is considered part of the adjacent channel.
 
->- If a channel is separated from another channel by a bar (an island-type feature < bankfull elevation) or boulder, then consider the side channel part of the adjacent channel.
+>  - If a channel is separated from another channel by a bar (an island-type feature < bankfull elevation) or boulder, then consider the side channel part of the adjacent channel.
 
 
 > 2. Side channel must be located within the active bankfull channel.
 Side channels within the active bankfull channel are subdivided into two categories:
 
->- Large side channel: Has between 16% and 49% of the total site streamflow at either end.
+>  - Large side channel: Has between 16% and 49% of the total site streamflow at either end.
 
->- Small side channel: Has < 16% flow at both ends.  Small side channels may be dry.
+>  - Small side channel: Has < 16% flow at both ends.  Small side channels may be dry.
 
 >Non-qualifying side channels are located outside the active bankfull channel and are not included in the survey.
 
