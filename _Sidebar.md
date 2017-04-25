@@ -13,11 +13,11 @@
   * [Lengths](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Lengths)
 * [Widths and Depths](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/WidthsAndDepths)
 * [Side Channels](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/SideChannels)
-* [Channel Units](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Channel Units)
+* [Channel Units](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Channel%20Units)
 * [Substrate Composition](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Substrate_metrics)
 * [Riparian Vegetation](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Riparian)
-* [Fish Cover](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Fish Cover)
-* [Large Wood](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Large Wood)
+* [Fish Cover](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Fish%20Cover)
+* [Large Wood](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Large%20Wood)
 
 * Habitat Capacity
     * [Habitat Suitability Indices](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/HSI)
