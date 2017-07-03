@@ -73,32 +73,32 @@ Width to depth ratios describe the cross-sectional shape of a channel and indica
 >2011-Present   
 
 #### Definitions
->#####Wetted Width Avg
+>##### Wetted Width Avg
 >Average width of the wetted channel measured from cross-sections.
->#####Wetted Width CV
+>##### Wetted Width CV
 > Coefficient of Variation of the wetted channel width measured from cross-sections.
->#####Wetted Width Integrated
+>##### Wetted Width Integrated
 >Average width of the wetted polygon for a site.
->#####Bankfull Width Avg
+>##### Bankfull Width Avg
 >Average width of the bankfull channel measured from cross-sections.
->#####Bankfull Width CV
+>##### Bankfull Width CV
 > Coefficient of Variation of the bankfull channel width measured from cross-sections.
->#####Bankfull Width Integrated
+>##### Bankfull Width Integrated
 > Average width of the bankfull polygon for a site.
 
 
 #### Calculations
->#####Wetted Width Avg
+>##### Wetted Width Avg
 >Average(wetted cross-section width<sub>1-*n* </sub>)
->#####Wetted Width CV
+>##### Wetted Width CV
 > StdDev(wetted cross-section width<sub>1-*n* </sub>) / (Average(wetted cross-section width<sub>1-*n* </sub>)
->#####Wetted Width Integrated
+>##### Wetted Width Integrated
 >Wetted Area / Wetted Site Length
->#####Bankfull Width Avg
+>##### Bankfull Width Avg
 >Average(bankfull cross-section width<sub>1-*n* </sub>)
->#####Bankfull Width CV
+>##### Bankfull Width CV
 > StdDev(bankfull cross-section width<sub>1-*n* </sub>) / Average(bankfull cross-section width<sub>1-*n* </sub>)
->#####Bankfull Width Integrated
+>##### Bankfull Width Integrated
 > Bankfull Area / Bankfull Site Length
 
 
@@ -117,32 +117,32 @@ Width to depth ratios describe the cross-sectional shape of a channel and indica
 >2011-Present   
 
 #### Definitions
->#####Wetted Depth SD
+>##### Wetted Depth SD  
 >Standard Deviation of water depths within the wetted channel.
->#####Bankfull Depth Avg
+>##### Bankfull Depth Avg  
 > Average depth of the bankfull channel.
->#####Bankfull Depth Max
+>##### Bankfull Depth Max  
 >Maximum depth of the bankfull channel.
->#####Thalweg Depth Avg
+>##### Thalweg Depth Avg  
 >Average of thalweg depths at a site.
->#####Thalweg Depth CV
+>##### Thalweg Depth CV  
 > Coefficient of Variation (CV) of thalweg depths at a site.
->#####Residual Pool Depth
+>##### Residual Pool Depth  
 > The average difference between the minimum pool elevation (maximum depth) and downstream end elevation (pool tail) of all Slow Water/Pool channel units.
 
 
 #### Calculations
->#####Wetted Depth SD
+>##### Wetted Depth SD  
 >StdDev(wetted depth <sub>1-*n* </sub>)
->#####Bankfull Depth Avg
+>##### Bankfull Depth Avg  
 > Average(bankfull depth <sub>1-*n* </sub>)
->#####Bankfull Depth Max
+>##### Bankfull Depth Max  
 >Max(bankfull depth)
->#####Thalweg Depth Avg
+>##### Thalweg Depth Avg  
 >Average(thalweg depth <sub>1-*n* </sub>)
->#####Thalweg Depth CV
+>##### Thalweg Depth CV  
 > StdDev(thalweg depth<sub>1-*n* </sub>) / Average(thalweg depth<sub>1-*n* </sub>)
->#####Residual Pool Depth
+>##### Residual Pool Depth  
 > Average<sub>Slow Water/Pool 1-*n* </sub>(downstream elevation - minimum elevation)
 
 ### Width To Depth Ratios
@@ -159,23 +159,23 @@ Width to depth ratios describe the cross-sectional shape of a channel and indica
 >2011-Present   
 
 #### Definitions
->#####Wetted Width To Depth Ratio Avg
+>##### Wetted Width To Depth Ratio Avg  
 >Average width to depth ratio of the wetted channel measured from cross-sections. Depths represent an average of 10 depths along each cross-section.
->#####Wetted Width To Depth Ratio CV
+>##### Wetted Width To Depth Ratio CV 
 > Coefficient of Variation of width to depth ratios of the wetted channel measured from cross-sections. Depths represent an average of 10 depths along each cross-section.
->#####Bankfull Width To Depth Ratio Avg
+>##### Bankfull Width To Depth Ratio Avg  
 >Average width to depth ratios of the bankfull channel measured from cross-sections. Depths represent an average of 10 depths along each cross-section.
->#####Bankfull Width To Depth Ratio CV
+>##### Bankfull Width To Depth Ratio CV 
 >Coefficient of Variation of width to depth ratios of the bankfull channel measured from cross-sections. Depths represent an average of 10 depths along each cross-section.
 
 #### Calculations
->#####Wetted Width To Depth Ratio Avg
+>##### Wetted Width To Depth Ratio Avg  
 >Average<sub>wetted cross-section 1-*n* </sub> ((cross-section width / Average(cross-section depth<sub>1-*n* </sub>)
->#####Wetted Width To Depth Ratio CV
+>##### Wetted Width To Depth Ratio CV  
 >StdDev<sub>wetted cross-section 1-*n* </sub> ((cross-section width / Average(cross-section depth<sub>1-*n* </sub>)) / Average<sub>wetted cross-section 1-*n* </sub> ((cross-section width / Average(cross-section depth<sub>1-*n* </sub>))
->#####Bankfull Width To Depth Ratio Avg
+>##### Bankfull Width To Depth Ratio Avg  
 >Average<sub>bankfull cross-section 1-*n* </sub> ((cross-section width / Average(cross-section depth<sub>1-*n* </sub>)
->#####Bankfull Width To Depth Ratio CV
+>##### Bankfull Width To Depth Ratio CV  
 >StdDev<sub>bankfull cross-section 1-*n* </sub> ((cross-section width / Average(cross-section depth<sub>1-*n* </sub>)) / Average<sub>bankfull cross-section 1-*n* </sub> ((cross-section width / Average(cross-section depth<sub>1-*n* </sub>))
 
 ----------
