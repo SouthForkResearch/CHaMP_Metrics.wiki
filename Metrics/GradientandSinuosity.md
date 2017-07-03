@@ -44,7 +44,7 @@ Gradient, sinuosity, and braidedness are all derived from the topographic survey
 #### Calculation:
 >((top of site water surface elevation at thalweg start point - bottom of site water surface elevation at thalweg end point)/Thalweg Site Length) *100  
 
-The start and end of the thalweg is determined by the 'in' and 'out' points collected by crews during the topo survey.
+>The start and end of the thalweg is determined by the 'in' and 'out' points collected by crews during the topo survey.
 
 ----------
 
