@@ -74,7 +74,7 @@ Stage specific (low flow, bankfull) areas and volumes are used to quantify the a
 ----------
 ### Channel Unit Areas and Volumes
 
-> For information on channel unit areas and volumes, refer to the [Channel Units](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Channel-Units)
+> For information on channel unit areas and volumes, refer to [Channel Units](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/Channel-Units)
 
 ----------
 ### [Metric/Method Changes](https://www.dropbox.com/s/06nko5nojxklpfx/CHaMP%20timeline%20of%20changes%20in%20data%20collection%20and%20summary_20150410_11292016.xlsx?dl=0)
