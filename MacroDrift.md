@@ -8,7 +8,7 @@ MACROINVERTEBRATE DRIFT
 ## Methods
 >Two drift nets are deployed to collect drifting macroinvertebrates.  The following steps outline data collection methods for macroinvertebrate drift.  
 
-#####Step 1.  Determine the Drift Cross-Section Location
+##### Step 1.  Determine the Drift Cross-Section Location  
 >Drift nets are always deployed above the site to avoid unintentional introduction of debris or macroinvertebrates into the drift sample.
 >
 >The ideal drift cross-section location is near the downstream end of a Fast Water channel unit (e.g., riffle or non-turbulent) with a length approximately equal to the average length of Fast Water channel units within the site. Drift cross-section locations will be very similar to ideal locations for measuring stream discharge. 
@@ -23,7 +23,7 @@ MACROINVERTEBRATE DRIFT
 
 > Note that drift nets become difficult to maintain and often clog at high flows.  At low flows they are inefficient at capturing macroinvertebrates.    
 
-#####Step 2.  Determine Net Deployment Locations Along Cross-Section
+##### Step 2.  Determine Net Deployment Locations Along Cross-Section  
 >Two drift nets are deployed adjacent to one another along the sample cross-section (Figure 1). Net deployment locations are chosen to best meet flow and depth criteria in Step 1.
 >
 > Separate nets along the cross-section. Avoid deploying nets side-by-side when possible. In small streams it may be necessary to place drift nets side-by-side so that each net can be deployed in areas of the channel that meet depth and flow criteria. In extremely small streams, there may only be space for a single net to be set in a location that best meets depth and flow criteria.
@@ -33,7 +33,7 @@ MACROINVERTEBRATE DRIFT
 >![](http://i.imgur.com/Zdf9npN.png)
 >**Figure 1.** View of active drift nets looking upstream. Avoid deploying drift nets side-by-side when possible.
 
-#####Step 3.  Deploy Drift Nets
+##### Step 3.  Deploy Drift Nets  
 >Drift nets are oriented perpendicular to, and facing the stream flow and anchored in the stream channel between two pieces of rebar driven into the streambed roughly 25 cm apart.
     
 >The bottom of the net mouth should be suspended 2 cm above the streambed by sliding vertical spacers over each piece of rebar (Figure 2).  The spacers are used to ensure that the bottom of the net does not come in contact with the stream bed and deters invertebrates from crawling into the net. The top of the net mouth should always extend above the stream surface.    
@@ -43,7 +43,7 @@ MACROINVERTEBRATE DRIFT
 >![](http://i.imgur.com/U0KpgVE.png)
 >**Figure 2.** Prevent the bottom of the net from resting on the streambed by using 2 cm vertical spacers.  The depth of flow is measured from the water surface to the bottom of the net mouth.
 
-#####Step 4.  Measure and Record Data
+##### Step 4.  Measure and Record Data  
 > For each drift net, the following information is measured:
 > 
 > - Start time
@@ -54,10 +54,10 @@ MACROINVERTEBRATE DRIFT
 > - End velocity
 > - Net width
 
-#####Step 5.  Collect Drift Sample
+##### Step 5.  Collect Drift Sample  
 >After completing drift collection, the sample material retained in each net (invertebrates and organic matter) is transferred into jars and preserved with 95% ethanol (EtOH). Each jar is attributed with a label indicating Site ID, date, crew, and net number.
 
-## Metrics
+## Metrics  
 |Metric Name|Metric Short Name|Unit of Measure|Ecological Concern|Engine
 |:---|:---|:---|:---|:---|
 |Drift Biomass|DriftBioMass  |g/m<sup>3</sup>	  |Productivity|Aux|
@@ -71,11 +71,11 @@ MACROINVERTEBRATE DRIFT
 >2014-2016  
 
 #### Definition
->#####Drift Biomass  
+>##### Drift Biomass  
 >Total biomass of invertebrates per volume of water.
 
 #### Calculation
->#####Drift Biomass
+>##### Drift Biomass
 >Sample Biomass = (sample dry weight / sub-sample proportion)<sub>net 1</sub> + (sample dry weight / sub-sample proportion)<sub>net 2</sub>
 
 >Sample Volume = ((average(start/end depth) x average(start/end velocity) x (end time - start time) x net width))<sub>net 1</sub> + ((average(start/end depth) x average(start/end velocity) x (end time - start time) x net width))<sub>net 2</sub>
@@ -84,8 +84,8 @@ MACROINVERTEBRATE DRIFT
 
 ---
 
-## Metric/Method Changes
-		INSERT LINK TO PAGE WITH METRIC/METHOD CHANGES OVER TIME
+## [Metric/Method Changes](https://www.dropbox.com/s/06nko5nojxklpfx/CHaMP%20timeline%20of%20changes%20in%20data%20collection%20and%20summary_20150410_11292016.xlsx?dl=0)
+		
 ## Metric Diagnostics
 		INSERT LINK TO PAGE W/ VARIANCE DECOMP RESULTS FOR ALL METRICS/YEARS
 ## Metric Application(s)
