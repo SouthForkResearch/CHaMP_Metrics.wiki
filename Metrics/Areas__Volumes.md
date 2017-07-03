@@ -1,4 +1,4 @@
-#Site Shape
+# Site Shape
 ---
 WETTED AREAS & VOLUMES
 ---
@@ -34,16 +34,17 @@ Stage specific (low flow, bankfull) areas and volumes are used to quantify the a
 >2011-Present  
 
 #### Definitions
->#####Wetted Area
+>##### Wetted Area  
 >Total wetted area of a site at the time of sampling.
->#####Bankfull Area
+>##### Bankfull Area  
 >Total bankfull area of a site.
 
 #### Calculations
->#####Wetted Area
->Total wetted surface area derived from GIS.
->#####Bankfull Area
->Total bankfull surface area derived from GIS.
+>##### Wetted Area  
+>Total wetted surface area is calculated from the Water Extent polygon created by crews during post-processing of the topographic survey in GIS ([CHaMP Topo Toolbar](http://champtools.northarrowresearch.com/)).
+
+>##### Bankfull Area  
+>Total bankfull surface area is calculated from the Bankfull polygon (bankfull extent) created by crews during post-processing of the topographic survey in GIS ([CHaMP Topo Toolbar](http://champtools.northarrowresearch.com/)).
 
 ----------
 ### Wetted and Bankfull Volume
@@ -57,16 +58,16 @@ Stage specific (low flow, bankfull) areas and volumes are used to quantify the a
 >2011-Present  
 
 #### Definitions
->#####Wetted Volume
+>##### Wetted Volume  
 >Total site wetted volume at the time of sampling.
->#####Bankfull Volume
+>##### Bankfull Volume  
 >Total bankfull volume at a site.
 
 #### Calculations
->#####Wetted Volume
+>##### Wetted Volume
 >sum((Water Surface DEM elevation<sub>raster cell 1-*n* </sub> - Topographic DEM elevation<sub>raster cell 1-*n* </sub>) * 0.01<sub>(cell area)</sub>)
 >
->#####Bankfull Volume
+>##### Bankfull Volume
 >sum((Bankfull DEM elevation<sub>raster cell 1-*n* </sub> - Topographic DEM elevation<sub>raster cell 1-*n* </sub>) * 0.01<sub>(cell area)</sub>)
 
 
