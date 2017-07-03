@@ -11,7 +11,7 @@ DISCHARGE
 > - Choosing a suitable cross-section location
 > - Collecting depth and velocity measurements along a cross-section
 
-#####Cross-Section Location
+##### Cross-Section Location
 
 > Suitable locations for measuring discharge are most often found in Fast Water Non-Turbulent channel units with a U-shaped cross-section free of obstructions. An ideal cross-section has the the following qualities:    
 
@@ -22,7 +22,7 @@ DISCHARGE
 > -  Flow is relatively uniform with no eddies, backwaters, or excessive turbulence
 
  
-#####Depth and Velocity Measurements
+##### Depth and Velocity Measurements
 > Once a suitable cross-section is located:
 > 
 1. A measuring tape is stretched across the stream perpendicular to the flow with the “zero” end on the left bank.
@@ -50,7 +50,7 @@ DISCHARGE
 >The volume of water passing through a stream cross-section per unit time (seconds) representing conditions at the time of sampling.
 
 #### Calculation
->#####Discharge 
+>##### Discharge 
 Calculate station discharge as the product of station width, depth, and velocity (Figure 2). Sum station discharge across all stations by calculating the depth x velocity x station increment for all stations except first (left edge) and last (right edge). Station discharge for first and last station is 0.5 x station width x depth x velocity.
 Then sum discharge across all stations. 
 
