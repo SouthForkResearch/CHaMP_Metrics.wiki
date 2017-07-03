@@ -23,7 +23,7 @@ SUMMER SOLAR ACCESS
 >2012-Present   
 
 #### Definition
->#####Solar Access: Summer Average
+>##### Solar Access: Summer Average
 The average available solar radiation available at a site from July-September. 
 
 #### Calculation
@@ -49,5 +49,6 @@ The average available solar radiation available at a site from July-September.
 		INSERT LINK TO PAGE W/ VARIANCE DECOMP RESULTS FOR ALL METRICS/YEARS
 ## Metric Application(s)
 > Solar input data along with conductivity and temperature are used to assess primary productivity at a site.
+Solar input data are used to validate the [solar input model](https://github.com/SouthForkResearch/solar_stream), which is used to estimate solar inputs continuously along the network
 ## References
 
