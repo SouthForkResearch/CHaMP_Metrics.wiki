@@ -73,7 +73,7 @@ Width to depth ratios describe the cross-sectional shape of a channel and indica
 >2011-Present   
 
 #### Definitions
->##### Wetted Width Avg
+>##### Wetted Width Avg  
 >Average width of the wetted channel measured from cross-sections.
 >##### Wetted Width CV
 > Coefficient of Variation of the wetted channel width measured from cross-sections.
