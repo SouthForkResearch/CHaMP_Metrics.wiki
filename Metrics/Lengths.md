@@ -54,7 +54,7 @@ Lengths describe the longitudinal extent of a site and can be used to standardiz
 >Bankfull centerline mainstem length + centerline length(s) derived from GIS.
 
 ----------
-### Metric/Method Changes
+### [Metric/Method Changes](https://www.dropbox.com/s/06nko5nojxklpfx/CHaMP%20timeline%20of%20changes%20in%20data%20collection%20and%20summary_20150410_11292016.xlsx?dl=0)
 >From 2011-2013, the wetted and bankfull centerlines only included the main channel. Small Side Channels were not identified as unique channel units in the field and centerlines did not split around qualifying island. Surveys are currently being updated to include both mainstem and side channel centerlines where applicable. For additional information on changes to data collecten methods, refer to Appendix H: Revising the Protocol in the 2015 CHaMP Protocol P.127.
 >
 ### Metric Diagnostics
