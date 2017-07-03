@@ -23,9 +23,9 @@ WATER CHEMISTRY
 >2011-Present
 
 #### Definitions
->#####Conductivity
+>##### Conductivity
 >Measure of the concentration of ionized materials in water, or the ability of water to conduct electrical current. 
->#####Alkalinity
+>##### Alkalinity
 > Measure of the capacity of water to neutralize an acid (buffering capacity). 
 
 ---
