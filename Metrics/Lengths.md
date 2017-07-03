@@ -1,4 +1,4 @@
-#Site Shape
+# Site Shape
 ---
 Lengths
 ---
@@ -29,28 +29,28 @@ Lengths describe the longitudinal extent of a site and can be used to standardiz
 >2011-Present  
 
 #### Definitions
->#####Wetted Site Length
+>##### Wetted Site Length
 >The total length of the mainstem wetted centerline derived from the wetted polygon.
->#####Bankfull Site Length
+>##### Bankfull Site Length
 >The total length of the mainstem bankfull centerline derived from the bankfull polygon.
->#####Thalweg Site Length
+>##### Thalweg Site Length
 >The total length of the thalweg at a site.
->#####Wetted Channel Total Length
+>##### Wetted Channel Total Length
 >Total length of the mainstem and side channel centerlines derived from the wetted polygon.
->#####Bankfull Channel Total Length
+>##### Bankfull Channel Total Length
 >Total length of the mainstem and side channel centerlines derived from the bankfull polygon.
 
 
 #### Calculations
->#####Wetted Site Length
+>##### Wetted Site Length
 >Mainstem wetted centerline length derived from GIS.
->#####Bankfull Site Length
+>##### Bankfull Site Length
 >Mainstem bankfull centerline length derived from GIS.
->#####Thalweg Site Length
+>##### Thalweg Site Length
 >Thalweg length derived from GIS.
->#####Wetted Channel Total Length
+>##### Wetted Channel Total Length
 >Wetted centerline mainstem length + centerline length(s) derived from GIS.
->#####Bankfull Channel Total Length
+>##### Bankfull Channel Total Length
 >Bankfull centerline mainstem length + centerline length(s) derived from GIS.
 
 ----------
