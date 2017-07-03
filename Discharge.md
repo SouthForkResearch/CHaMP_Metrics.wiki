@@ -46,7 +46,7 @@ DISCHARGE
 >2011-Present  
 
 #### Definition
->#####Discharge  
+>##### Discharge  
 >The volume of water passing through a stream cross-section per unit time (seconds) representing conditions at the time of sampling.
 
 #### Calculation
@@ -59,8 +59,7 @@ Then sum discharge across all stations.
 
 ---
 
-## Metric/Method Changes
-		INSERT LINK TO PAGE WITH METRIC/METHOD CHANGES OVER TIME
+## [Metric/Method Changes](https://www.dropbox.com/s/06nko5nojxklpfx/CHaMP%20timeline%20of%20changes%20in%20data%20collection%20and%20summary_20150410_11292016.xlsx?dl=0)
 ## Metric Diagnostics
 		INSERT LINK TO PAGE W/ VARIANCE DECOMP RESULTS FOR ALL METRICS/YEARS
 ## Metric Application(s)
