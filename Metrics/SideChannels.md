@@ -49,19 +49,19 @@ Side channels within the active bankfull channel are subdivided into two categor
 >2014-Present  
 
 #### Definitions
->#####Wetted Large Side Channel Area
+>##### Wetted Large Side Channel Area
 >Sum of channel unit areas within a large side channel.
->#####Wetted Small Side Channel Area
+>##### Wetted Small Side Channel Area
 >Sum of channel unit areas classified as Small Side Channel units.
->#####Wetted Side Channel Percent By Area
+>##### Wetted Side Channel Percent By Area
 >Ratio of the total area of channel units in side channels (both large and small) divided by the total area of channel unit polygons at a site.
 
 #### Calculations
->#####Wetted Large Side Channel Area
+>##### Wetted Large Side Channel Area
 >Sum(channel unit areas<sub>large side channel</sub>)
->#####Wetted Small Side Channel Area
+>##### Wetted Small Side Channel Area
 >Sum(channel unit areas<sub>small side channel</sub>)
->#####Wetted Side Channel Percent By Area
+>##### Wetted Side Channel Percent By Area
 >((Sum(channel unit areas<sub>large side channel</sub>) + Sum(channel unit areas<sub>small side channel</sub>)) / Sum(channel unit areas <sub>main channel + large side channel + small side channel</sub>)) * 100
 
 ## Metric/Method Changes
