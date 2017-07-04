@@ -41,15 +41,15 @@ Large Woody Debris (LWD) is an important component of quality habitat, especiall
 
 
 #### Definitions
->#####Large Wood Frequency: Wetted
+>##### Large Wood Frequency: Wetted  
 >Number of large wood pieces per 100 meters within the wetted channel.
->#####Large Wood Frequency: Bankfull
+>##### Large Wood Frequency: Bankfull  
 >Number of large wood pieces per 100 meters within the bankfull channel.
 
 #### Calculations
->#####Large Wood Frequency: Wetted
+>##### Large Wood Frequency: Wetted  
 >(Count wetted LWD / Wetted Site Length) * 100.
->#####Large Wood Frequency: Bankfull
+>##### Large Wood Frequency: Bankfull  
 >((Count bankfull LWD) + (Count wetted LWD)) / Wetted Site Length) * 100.
 
 ### Large Wood Volume
@@ -70,45 +70,45 @@ Large Woody Debris (LWD) is an important component of quality habitat, especiall
 
 
 #### Definitions
->#####Large Wood Volume: Wetted
+>##### Large Wood Volume: Wetted  
 >Total volume of  large wood pieces  within the wetted channel.
->#####Large Wood Volume: Bankfull
+>##### Large Wood Volume: Bankfull  
 >Total volume of  large wood pieces  within the bankfull channel.
->#####Large Wood Volume: Wetted Slow Water
+>##### Large Wood Volume: Wetted Slow Water  
 Total volume of large wood pieces  within the wetted channel and Slow Water/Pool channel units.
->#####Large Wood Volume: Bankfull Slow Water
+>##### Large Wood Volume: Bankfull Slow Water  
 >Total volume of large wood pieces  within the bankfull channel and Slow Water/Pool channel units.
->#####Large Wood Volume: Wetted Fast Turbulent
+>##### Large Wood Volume: Wetted Fast Turbulent  
 >Total volume of large wood pieces  within the wetted channel and Fast Turbulent channel units.
->#####Large Wood Volume: Bankfull Fast Turbulent
+>##### Large Wood Volume: Bankfull Fast Turbulent  
 >Total volume of large wood pieces  within the bankfull channel and Fast Turbulent channel units.
->#####Large Wood Volume: Wetted Fast NonTurbulent
+>##### Large Wood Volume: Wetted Fast NonTurbulent  
 >Total volume of large wood pieces  within the wetted channel and Fast NonTurbulent channel units.
->#####Large Wood Volume: Bankfull Fast NonTurbulent
+>##### Large Wood Volume: Bankfull Fast NonTurbulent  
 >Total volume of large wood pieces  within the bankfull channel and Fast NonTurbulent channel units.
 
 
 #### Calculations
->#####Large Wood Volume: Wetted
+>##### Large Wood Volume: Wetted  
 >Sum(diameter x length)<sub>wetted LWD 1-*n* </sub>
->#####Large Wood Volume: Bankfull
+>##### Large Wood Volume: Bankfull  
 >Sum(diameter x length)<sub>wetted LWD 1-*n* </sub>) + Sum(diameter x length)<sub>bankfull LWD 1-*n* </sub>
->#####Large Wood Volume: Wetted Slow Water
+>##### Large Wood Volume: Wetted Slow Water  
 >Sum(diameter x length)<sub>wetted LWD 1-*n* </sub> within Slow Water/Pool channel units
->#####Large Wood Volume: Bankfull Slow Water
+>##### Large Wood Volume: Bankfull Slow Water  
 >Sum(diameter x length)<sub>wetted LWD 1-*n* </sub>) + Sum(diameter x length)<sub>bankfull LWD 1-*n* </sub> within Slow Water/Pool channel units
->#####Large Wood Volume: Wetted Fast Turbulent
+>##### Large Wood Volume: Wetted Fast Turbulent  
 >Sum(diameter x length)<sub>wetted LWD 1-*n* </sub> within Fast Water Turbulent channel units
->#####Large Wood Volume: Bankfull Fast Turbulent
+>##### Large Wood Volume: Bankfull Fast Turbulent  
 >Sum(diameter x length)<sub>wetted LWD 1-*n* </sub>) + Sum(diameter x length)<sub>bankfull LWD 1-*n* </sub> within Fast Water Turbulent channel units
->#####Large Wood Volume: Wetted Fast NonTurbulent
+>##### Large Wood Volume: Wetted Fast NonTurbulent  
 >Sum(diameter x length)<sub>wetted LWD 1-*n* </sub> within Fast Water Non-Turbulent channel units
->#####Large Wood Volume: Bankfull Fast NonTurbulent
+>##### Large Wood Volume: Bankfull Fast NonTurbulent  
 >Sum(diameter x length)<sub>wetted LWD 1-*n* </sub>) + Sum(diameter x length)<sub>bankfull LWD 1-*n* </sub> within Fast Water Non-Turbulent channel units
 
 ---
 
-## Metric/Method Changes
+## [Metric/Method Changes](https://www.dropbox.com/s/06nko5nojxklpfx/CHaMP%20timeline%20of%20changes%20in%20data%20collection%20and%20summary_20150410_11292016.xlsx?dl=0)
 * [Large Wood](https://github.com/SouthForkResearch/CHaMP_Metrics/wiki/LWD_ProtocolChanges)	
 
 ## Metric Diagnostics
