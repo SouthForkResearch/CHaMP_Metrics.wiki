@@ -12,7 +12,7 @@ Channel units provide the finest scale of resolution for which data is collected
 **Figure 1.** Characteristics defining Tier I channel unit types and dichotomous key outlining two-tiered hierarchical classification.
 
 
->1. At the site, delineate channel unit boundaries and classify based on two-tiered hierarchical system. Each channel unit is attributed to a *Channel Segment Number*.
+1. At the site, delineate channel unit boundaries and classify based on two-tiered hierarchical system. Each channel unit is attributed to a *Channel Segment Number*.
 2. Measure channel unit attributes within each channel unit boundary.  
 	Measured attributes include:
 	- Large Woody Debris
@@ -27,6 +27,9 @@ Channel units provide the finest scale of resolution for which data is collected
 
 >![Channel Unit Image](http://i.imgur.com/U1rZnkI.jpg)
 <span style="color:black;font-family:Calibri lite;font-size:14;"> **Figure 2.** Channel Unit boundaries delineated at a site are surveyed and transferred to the topographic survey during post-processing where channel unit metrics can be calculated.
+
+![](http://i.imgur.com/W2qTSYn.jpg)
+**Figure 3.** Examples of different Tier I and II channel unit types.
 
 ## Metrics
 #### Tier I Channel Unit Frequencies
@@ -104,16 +107,15 @@ Channel units provide the finest scale of resolution for which data is collected
 >Average of (pool max depth - pool tail (exit) depth) for all Slow Water/Pool units 
 
 ----------
-## Metric/Method Changes
->Metric/Method Change History page.
+## [Metric/Method Changes](https://www.dropbox.com/s/06nko5nojxklpfx/CHaMP%20timeline%20of%20changes%20in%20data%20collection%20and%20summary_20150410_11292016.xlsx?dl=0)
+
 ## Metric Reliability
 >Link to Variance Decomposition/Repeat Survey Results.
 ## References
 >Hawkins, C.P., Kershner, J.L., Bisson, P.A., et al., 1993. A hierarchical approach to classifying stream habitat features. Fisheries 18, 3–12.  
 
 
-![](http://i.imgur.com/W2qTSYn.jpg)
-**Figure 3.** Examples of different Tier I and II channel unit types.
+
 
 ## Applicability Example
 >Floodplain connectivity and instream channel complexity have been identified as Ecological Concerns limiting steelhead and Spring Chinook populations in the Tucannon River basin. To address this Ecological Concern, two types of restoration actions have been implemented within the basin; levee removal and large wood placement.
