@@ -1,11 +1,11 @@
 ---
 HABITAT SUITABILITY MODELS
 ---
-##Preparing CHaMP Data For Running HSMs
-##Overview
+## Preparing CHaMP Data For Running HSMs
+## Overview
 Before running Habitat Suitability Models in the HSM Software (http://habitat.northarrowresearch.com/), there are a number of steps that need to be taken in order to prepare your input data. This page provides guidance on those steps.
 
-###Step 1. Define Objective(s)
+### Step 1. Define Objective(s)
 >Your HSM analysis objectives will help determine the data that goes into the hydraulic model. Potential objectives include running HSMs to examine:
 
 > - Status of habitat suitability at site(s) within a given year.
@@ -13,7 +13,7 @@ Before running Habitat Suitability Models in the HSM Software (http://habitat.no
 > - Changes in habitat suitability at site(s) at multiple stages (discharges).
 > - Changes in habitat suitability due to planned restoration.  
 
-###Step 2. Review Hydraulic Model Inputs
+### Step 2. Review Hydraulic Model Inputs
 >The results from your hydraulic model are only as good as the data you put in. Therefore, it is advised that you assess your inputs before running. The three inputs to the hydraulic model are:
 
 >![](http://i.imgur.com/wYUcFYL.png)
@@ -22,10 +22,10 @@ Before running Habitat Suitability Models in the HSM Software (http://habitat.no
 
 >Before running the hydraulic model, a review should be conducted on the quality of your input data. This includes examining discharge and roughness metrics between years.
 
->###QA Example:###
+>### QA Example: ###
 > In this example we were interested in changes in habitat suitability at a site due to restoration.
 
-> ####Discharge####
+> #### Discharge ####
 ![](http://i.imgur.com/uOxZdsf.png)
 
 ><span style="co;font-family:Calibri lite;font-size:14;"> **Figure 1.** Discharge outlier at site identified through QA process.
@@ -43,7 +43,7 @@ Before running Habitat Suitability Models in the HSM Software (http://habitat.no
 > - Use data from nearby sites to estimate discharge at time of sampling. Needs to be corrected in cm.org.
 > - Discharge used in hydraulic model depends on your objective. In the case of comparisons between years, standardize discharge inputs for all years. In this case we may want to take the average of "quality" discharges for all years.
 
-> ####Roughness (d84)####
+> #### Roughness (d84) ####
 ![](http://i.imgur.com/9IHOPOi.png)
 ><span style="co;font-family:Calibri lite;font-size:14;"> **Figure 1.** Roughness (d84) outlier at site identified through QA process.
 
@@ -61,10 +61,10 @@ Before running Habitat Suitability Models in the HSM Software (http://habitat.no
 > 
 > **In Summary,** know the quality of your inputs and how they will influence the outputs from the hydraulic model!
 > 
-###Step 3. Review Hydraulic Model Outputs
+### Step 3. Review Hydraulic Model Outputs
 >Before running any HSM, you need to review the hydraulic model outputs. The first item to review are:
 >
->####Boundary Conditions####
+>#### Boundary Conditions ####
 >
 >Boundary conditions refer to the inlet and outlet of the survey where the hydraulic model begins its flow computations. The CHaMP default is to clip each survey by 10m at the top and bottom of the topo survey along an x or y axis (Figure 3). Boundary conditions can be viewed in the hydraulic model output folder by viewing the image titled "Boundary_Conditions.jpg".
 ![](http://i.imgur.com/eze8IxQ.png)
@@ -81,6 +81,6 @@ Before running Habitat Suitability Models in the HSM Software (http://habitat.no
 > - When survey extents differ among years. In this case, a common boundary among years should be selected, especially when comparing year to year differences. In most cases, differences will be negligible if the bottom and top of site were surveyed in the correct place over multiple visits. Boundary coordinates can be standardized for all year.
 > ![](http://i.imgur.com/46f7dqe.png)
 
-For more information on the Delft 3D hydraulic process and outputs, see ##LINK TO HYDRO##
+Visit the [CHaMP Delft 3D hydraulic modeling[(https://github.com/SouthForkResearch/Hydraulic-Modeling/wiki) page for more information on process and outputs.
 
  
