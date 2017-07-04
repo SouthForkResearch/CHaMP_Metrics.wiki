@@ -17,7 +17,7 @@ Riparian vegetation influences many aspects of a stream's hydrology and morpholo
 >![](http://i.imgur.com/IqkUHj6.jpg)
 >**Figure 2.** Riparian cover is assessed within three vertical layers. The canopy layer (>5m), understory layer (0.5-5m), and ground layer (<5m).
 >
->#####Canopy Layer (>5 m):
+>##### Canopy Layer (>5 m):  
 - coniferous  
 - deciduous
 - broadleaf evergreen (i.e., Russian-olive) 
@@ -25,14 +25,14 @@ Riparian vegetation influences many aspects of a stream's hydrology and morpholo
 
 > In addition to the vegetation types listed above, areal cover is estimated for: 1) large trees (> 0.3 m diameter at breast height (DBH)) and 2) small trees (< 0.3 m DBH). The sum of canopy layer by vegetation type must equal the sum of canopy layer by size.
 
->#####Understory Layer (0.5 - 5 m):
+>##### Understory Layer (0.5 - 5 m):  
 - coniferous trees or shrubs   
 - deciduous trees or shrubs  
 - broadleaf evergreen (i.e., Oregon grape,  sagebrush, *ceanothus*)  
 - forbs and grasses 
 - dead woody vegetation 
 
->#####Ground Cover Layer (<0.5 m):
+>##### Ground Cover Layer (<0.5 m):  
 - trees, woody shrubs and tree seedlings (including basal area of live or dead trees)
 - forbs and grasses (includes moss and lichens)  
 - bare dirt 
@@ -54,47 +54,47 @@ Riparian vegetation influences many aspects of a stream's hydrology and morpholo
 >2011-Present  
 
 #### Definitions
->#####Riparian Cover: Big Tree   
+>##### Riparian Cover: Big Tree   
 Percent aerial coverage from big trees (>0.3 m DBH) in the canopy. Maximum value is 100%.
 
->#####Riparian Cover: No Cover   
+>##### Riparian Cover: No Cover   
 Percent of riparian canopy cover devoid of vegetation. Maximum value is 100%. Inverse is percent canopy cover.
 
->#####Riparian Cover: Coniferous   
+>##### Riparian Cover: Coniferous   
 Percent of coniferous cover in the canopy and understory. Maximum value is 200%.
 
->#####Riparian Cover: Understory   
+>##### Riparian Cover: Understory   
 Percent of understory vegetation cover. Maximum value is 100%.
 
->#####Riparian Cover: Ground   
+>##### Riparian Cover: Ground   
 Percent  of groundcover vegetation. Maximum value is 100%.
 
->#####Riparian Cover: Non-Woody   
+>##### Riparian Cover: Non-Woody   
 Percent of non-woody vegetation cover in the understory and as groundcover. Maximum value is 200%.
 
->#####Riparian Cover: Woody   
+>##### Riparian Cover: Woody   
 Percent of woody vegetation cover in the canopy, understory, and as groundcover. Maximum value is 300%.
 
 #### Calculations
->#####Riparian Cover: Big Tree
+>##### Riparian Cover: Big Tree
 >Average(Big Trees<sub>canopy layer </sub>)<sub>plot 1-10 </sub>
  
->#####Riparian Cover: No Cover
+>##### Riparian Cover: No Cover
 >100 - Average(coniferous<sub>canopy layer </sub> + deciduous<sub>canopy layer </sub> + broadleaf evergreen<sub>canopy layer </sub> + dead woody<sub>canopy layer </sub>)<sub>plot 1-10</sub>   
 
->#####Riparian Cover: Coniferous   
+>##### Riparian Cover: Coniferous   
 Average(coniferous<sub>canopy layer </sub> + coniferous<sub>understory layer</sub>)<sub>plot 1-10 </sub>
 
->#####Riparian Cover: Understory   
+>##### Riparian Cover: Understory   
 Average(coniferous/shrubs<sub>understory layer </sub> + deciduous/shrubs<sub>understory layer</sub> + broadleaf evergreen<sub>understory layer</sub> + dead woody<sub>understory layer</sub>)<sub>plot 1-10</sub>
 
->#####Riparian Cover: Ground   
+>##### Riparian Cover: Ground   
 Average(trees/woody shrubs/seedlings<sub>ground layer </sub> + non-woody forbs/grasses<sub>ground layer</sub> + bare dirt<sub>ground layer</sub> + duff/woody debris + dead woody<sub>ground layer</sub>)<sub>plot 1-10</sub>
 
->#####Riparian Cover: Non-Woody   
+>##### Riparian Cover: Non-Woody   
 Average(forbs/grasses<sub>understory layer</sub> + woody forbs/grasses<sub>ground layer</sub>)<sub>plot 1-10</sub>
 
->#####Riparian Cover: Woody   
+>##### Riparian Cover: Woody   
 Average((coniferous + deciduous + broadleaf evergreen + dead woody)<sub>canopy layer</sub>) + (coniferous/shrubs + deciduous/shrubs + broadleaf evergreen + dead woody)<sub>understory layer</sub>) + (trees/woody shrubs/seedlings)<sub>groundcover layer</sub>)<sub>plot 1-10</sub>)
 
 ---
