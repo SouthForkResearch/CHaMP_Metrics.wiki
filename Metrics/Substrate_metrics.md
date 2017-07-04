@@ -52,23 +52,23 @@ The distribution and size of stream bed particles provides an indication of pote
 >Substrate Embeddedness Avg: 2012-Present    
 
 #### Definitions
->#####D16
+>##### D16  
 >Diameter of the 16th percentile particle.
->#####D50
+>##### D50  
 > Median (50th percentile) particle diameter.
->#####D84
+>##### D84  
 > Diameter of the 84th percentile particle.
->#####Embeddedness Avg
+>##### Embeddedness Avg  
 > Average cobble embeddedness.
 #### Calculations
 	Need to add this calculation.
->#####D16
+>##### D16  
 >Diameter of the 16th percentile particle.
->#####D50
+>##### D50  
 > Median (50th percentile) particle diameter.
->#####D84
+>##### D84  
 > Diameter of the 84th percentile particle.
->#####Embeddedness Avg
+>##### Embeddedness Avg  
 > Average(percent buried x percent fines)
 
 ----------
@@ -86,23 +86,23 @@ The distribution and size of stream bed particles provides an indication of pote
 >2011-Present  
 
 #### Definitions
->#####Substrate Est: Boulders
+>##### Substrate Est: Boulders  
 >Percent of boulders (256-4000 mm) within the wetted site area.
->#####Substrate Est: Cobbles
+>##### Substrate Est: Cobbles  
 > Percent of cobbles (64-256 mm) within the wetted site area.
->#####Substrate Est: Coarse and Fine Gravel
+>##### Substrate Est: Coarse and Fine Gravel  
 > Percent of coarse and fine gravel (2-64 mm) within the wetted site area.
->#####Substrate Est: Sand and Fines
+>##### Substrate Est: Sand and Fines  
 > Percent of sand and fine sediment (0.01-2 mm) within the wetted site area.
 
 #### Calculations
->#####Substrate Est: Boulders
+>##### Substrate Est: Boulders  
 >Sum((proportion of Boulders<sub>1-*n* </sub> * channel unit area<sub>1-*n* </sub>) / (sum of all channel unit areas<sub>1-*n* </sub>)) * 100
->#####Substrate Est: Cobbles
+>##### Substrate Est: Cobbles  
 >Sum((proportion of Cobbles<sub>1-*n* </sub> * channel unit area<sub>1-*n* </sub>) / (sum of all channel unit areas<sub>1-*n* </sub>)) * 100
->#####Substrate Est: Coarse and Fine Gravel
+>##### Substrate Est: Coarse and Fine Gravel  
 >Sum(((proportion of Coarse Gravel + Fine Gravel<sub>1-*n* </sub>) * channel unit area<sub>1-*n* </sub>) / (sum of all channel unit areas<sub>1-*n* </sub>)) * 100
->#####Substrate Est: Sand and Fines
+>##### Substrate Est: Sand and Fines  
 >Sum(((proportion of Sand + Fines<sub>1-*n* </sub>) * channel unit area<sub>1-*n* </sub>) / (sum of all channel unit areas<sub>1-*n* </sub>)) * 100
 
 ----------
@@ -117,26 +117,26 @@ The distribution and size of stream bed particles provides an indication of pote
 >2011-Present  
 
 #### Definitions
->#####Substrate < 2mm
+>##### Substrate < 2mm  
 >Average percentage of pool tail substrates comprised of fine sediment <2 mm.
->#####Substrate < 6mm
+>##### Substrate < 6mm  
 >Average percentage of pool tail substrates comprised of sediment <6 mm.
 
 #### Calculations
->#####Substrate < 2mm
+>##### Substrate < 2mm  
 >Average<sub>Grid1-*n* </sub>((count of fines <2 mm) / (50 - count of non-measurable grid intersections)) * 100
 
->#####Substrate < 6mm
+>##### Substrate < 6mm  
 >Average<sub>Grid1-*n* </sub>((count of fines <2 mm + count of fines 2-6 mm) / (50 - count of non-measurable grid intersections)) * 100
 
 
 ----------
 ### Metric/Method Changes
-> #####Pebble Counts and Embeddedness
+> ##### Pebble Counts and Embeddedness  
 > - From 2011-2012, 210 particles were measured. Starting in 2013, the number of measured particles was reduced to 110.
 > - In 2011, cobble embeddedness was estimated as the percentage of a cobbles surface surrounded by fine sediment. Starting in 2012, the measurements of percent buried and the percent of the buried portion surrounded by fines were added to reduce observer variability.
 
-> #####Pool Tail Fines
+> ##### Pool Tail Fines  
 > - In 2011, fines were measured in the first 10 scour and plunge pools in the main channel. Starting in 2012, fines were measured in the first 10 scour and plunge pools in both the main channel and large side channels. If there were <10 pools at a site, additional fines measurements were conducted in fast water non-turbulent channel units in main channel.
 
 ### Metric Diagnostics
