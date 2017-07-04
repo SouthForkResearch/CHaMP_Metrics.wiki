@@ -2,10 +2,10 @@
 HABITAT SUITABILITY INDICES
 ---
 
-##Background/Rationale
+## Background/Rationale
 Habitat Suitability Models provide a model of habitat quality and quantity for species (Chinook salmon, steelhead) based on specific life-stages (i.e., juvenile rearing, spawning). The quality of habitat is characterized by applying species and life-stage specific suitability curves from abiotic variables such as depth, velocity, and substrate.
 
-##Methods
+## Methods
 >The Habitat Suitability Index (HSI) model uses inputs from the Delft3D hydraulic model (depth, velocity) and CHaMP auxiliary dataset (ocular substrate measurements by channel unit) to derive indices of habitat suitability.
 
 >1. Derive hydraulic model from CHaMP topographic survey and discharge measurement.
@@ -28,7 +28,7 @@ Habitat Suitability Models provide a model of habitat quality and quantity for s
 	- Final combined Habitat Suitability values are summarized by calculating the geometric mean (default) of all inputs on a cell by cell basis. Alternative summary calculations include: arithmetic mean, product, minimum, and weighted mean.
  		
 
-##Metrics
+## Metrics
 
 
 |Metric Name|Metric Short Name|Unit of Measure|Ecological Concern|Engine
@@ -40,19 +40,19 @@ Habitat Suitability Models provide a model of habitat quality and quantity for s
 >2011-Present (Accessible through Habitat Modeling Software) 
 
 #### Definitions
->#####Weighted Usable Area
+>##### Weighted Usable Area  
 > Total sum of stream area having preferable habitat conditions based on abiotic variables.
->#####Normalized Weighted Usable Area
+>##### Normalized Weighted Usable Area  
 > Normalized area of the stream having preferable habitat conditions based on abiotic variables.
 
 #### Calculations
->#####Weighted Usable Area
+>##### Weighted Usable Area  
 >WUA = sum(HSIi * Area)
->#####Normalized Weighted Usable Area
->WUA = sum(HSIi * Area)
+>##### Normalized Weighted Usable Area  
+>WUA = sum(HSIi * Area) 
 
 
-##References
+## References  
 >Maret TR, Hortness JE, and Ott DS. 2006. Instream flow characterization of upper Salmon River Basin streams, central Idaho, 2005: US Geological survey Scientific Investigations Report 2006-5230, 110 p.
 
 >Raleigh RF, Miller WJ, and Nelson PC. 1986. Habitat suitability index models and instream flow suitability curves: Chinook salmon. US Fish and Wildlife Service. Biological Report 82(10.122). 64 pp.
@@ -61,7 +61,7 @@ Habitat Suitability Models provide a model of habitat quality and quantity for s
 
 ><span style="color:black;font-family:Calibri lite;font-size:14;"> **Figure 2.** Examples of abiotic inputs, Habitat Suitability Curves, HSC outputs, and final HSI results for steelhead spawners at CHaMP site CBW05583-481459 on the mainstem Tucannon River.
 
-##Applicability Example
+##Metric Application
 >Reduction in channel complexity due to a lack of large woody debris has been identified as an Ecological Concern limiting steelhead production in the Asotin Creek watershed. To address this Ecological Concern, an implementation strategy of installing Post Assisted Log Structures (PALS) in tributaries of Asotin Creek (South Fork Asotin, North Fork Asotin, and Charley Creeks) was conducted from 2012-2014. These structures are designed to increase channel complexity by disrupting flow paths and creating constriction forced pools, eddies, and bars (Figure 3).
 
 >![](http://i.imgur.com/FjbLCkN.jpg)
