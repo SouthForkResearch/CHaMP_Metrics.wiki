@@ -61,7 +61,7 @@ Habitat Suitability Models provide a model of habitat quality and quantity for s
 
 ><span style="color:black;font-family:Calibri lite;font-size:14;"> **Figure 2.** Examples of abiotic inputs, Habitat Suitability Curves, HSC outputs, and final HSI results for steelhead spawners at CHaMP site CBW05583-481459 on the mainstem Tucannon River.
 
-##Metric Application
+## Metric Application
 >Reduction in channel complexity due to a lack of large woody debris has been identified as an Ecological Concern limiting steelhead production in the Asotin Creek watershed. To address this Ecological Concern, an implementation strategy of installing Post Assisted Log Structures (PALS) in tributaries of Asotin Creek (South Fork Asotin, North Fork Asotin, and Charley Creeks) was conducted from 2012-2014. These structures are designed to increase channel complexity by disrupting flow paths and creating constriction forced pools, eddies, and bars (Figure 3).
 
 >![](http://i.imgur.com/FjbLCkN.jpg)
