@@ -3,7 +3,7 @@ HABITAT SUITABILITY MODELS
 ---
 ## Preparing CHaMP Data For Running HSMs
 ## Overview
-Before running Habitat Suitability Models in the HSM Software (http://habitat.northarrowresearch.com/), there are a number of steps that need to be taken in order to prepare your input data. This page provides guidance on those steps.
+Before running Habitat Suitability Models in the [HSM Software](http://habitat.northarrowresearch.com/), there are a number of steps that need to be taken in order to prepare your input data. This page provides guidance on those steps.
 
 ### Step 1. Define Objective(s)
 >Your HSM analysis objectives will help determine the data that goes into the hydraulic model. Potential objectives include running HSMs to examine:
@@ -81,6 +81,6 @@ Before running Habitat Suitability Models in the HSM Software (http://habitat.no
 > - When survey extents differ among years. In this case, a common boundary among years should be selected, especially when comparing year to year differences. In most cases, differences will be negligible if the bottom and top of site were surveyed in the correct place over multiple visits. Boundary coordinates can be standardized for all year.
 > ![](http://i.imgur.com/46f7dqe.png)
 
-Visit the [CHaMP Delft 3D hydraulic modeling[(https://github.com/SouthForkResearch/Hydraulic-Modeling/wiki) page for more information on process and outputs.
+Visit the [CHaMP Delft 3D hydraulic modeling](https://github.com/SouthForkResearch/Hydraulic-Modeling/wiki) page for more information on process and outputs.
 
  
