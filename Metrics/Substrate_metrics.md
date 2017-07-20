@@ -61,7 +61,7 @@ The distribution and size of stream bed particles provides an indication of pote
 >##### Embeddedness Avg  
 > Average cobble embeddedness.
 #### Calculations
-	Need to add this calculation.
+
 >##### D16  
 >Diameter of the 16th percentile particle.
 >##### D50  
@@ -97,13 +97,14 @@ The distribution and size of stream bed particles provides an indication of pote
 
 #### Calculations
 >##### Substrate Est: Boulders  
->Sum((proportion of Boulders<sub>1-*n* </sub> * channel unit area<sub>1-*n* </sub>) / (sum of all channel unit areas<sub>1-*n* </sub>)) * 100
+>(Sum(Proportion of Boulders * Channel Unit Area)<sub>Channel Units 1-*n*</sub> / Sum(Channel Unit Area)<sub>Channel Units 1-*n*</sub>) * 100
 >##### Substrate Est: Cobbles  
->Sum((proportion of Cobbles<sub>1-*n* </sub> * channel unit area<sub>1-*n* </sub>) / (sum of all channel unit areas<sub>1-*n* </sub>)) * 100
+>(Sum(Proportion of Cobbles * Channel Unit Area)<sub>Channel Units 1-*n*</sub> / Sum(Channel Unit Area)<sub>Channel Units 1-*n*</sub>) * 100
 >##### Substrate Est: Coarse and Fine Gravel  
->Sum(((proportion of Coarse Gravel + Fine Gravel<sub>1-*n* </sub>) * channel unit area<sub>1-*n* </sub>) / (sum of all channel unit areas<sub>1-*n* </sub>)) * 100
+>(Sum((Proportion of Coarse Gravel + Fine Gravel) * Channel Unit Area)<sub>Channel Units 1-*n*</sub> / Sum(Channel Unit Area)<sub>Channel Units 1-*n*</sub>) * 100
 >##### Substrate Est: Sand and Fines  
->Sum(((proportion of Sand + Fines<sub>1-*n* </sub>) * channel unit area<sub>1-*n* </sub>) / (sum of all channel unit areas<sub>1-*n* </sub>)) * 100
+>(Sum((Proportion of Sand + Fines) * Channel Unit Area)<sub>Channel Units 1-*n*</sub> / Sum(Channel Unit Area)<sub>Channel Units 1-*n*</sub>) * 100
+
 
 ----------
 ### Pool Tail Fines
