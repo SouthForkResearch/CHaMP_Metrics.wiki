@@ -57,41 +57,40 @@ Fish cover provides refugia from water velocity, predators, competitors, and tem
 >2011-Present
 #### Definitions
 >##### Fish Cover: LW  
-Percent of wetted area that has woody debris as fish cover. Note that there is no size restriction on woody debris.
+>Percent of wetted area that has woody debris as fish cover. Note that there is no size restriction on woody debris.
 
 >##### Fish Cover: Terrestrial Vegetation  
-Percent of wetted area that has live terrestrial vegetation as fish cover.   
+>Percent of wetted area that has live terrestrial vegetation as fish cover.   
 >##### Fish Cover: Artificial  
-Percent of wetted area that has artificial structure as fish cover. Rip-rap and logs placed for restoration purposes are not included in this category.
+>Percent of wetted area that has artificial structure as fish cover. Rip-rap and logs placed for restoration purposes are not included in this category.
 
 >##### Fish Cover: Aquatic Vegetation  
-Percent of wetted area that has aquatic vegetation as fish cover.   
+>Percent of wetted area that has aquatic vegetation as fish cover.   
 
 >##### Fish Cover: None  
-Percent of wetted area with no fish cover.
+>Percent of wetted area with no fish cover.
 
 >##### Fish Cover: Total 
-Percent of wetted area with the following types of cover: woody debris, terrestrial vegetation, artivicial, and aquatic vegetation.
+>Percent of wetted area with the following types of cover: woody debris, terrestrial vegetation, artificial, and aquatic vegetation.
 
 #### Calculations
 >##### Fish Cover: LW  
-Sum(Proportion of Woody Debris x Channel Unit Area)<sub>Channel Units 1-*n*</sub>
-
+>(Sum(Proportion of Large Woody Debris x Channel Unit Area)<sub>Channel Units 1-*n*</sub> / Sum(Channel Unit Area)<sub>Channel Units 1-*n*</sub>) * 100
 
 >##### Fish Cover: Terrestrial Vegetation  
-Sum(Proportion of Terrestrial Vegetation x Channel Unit Area)<sub>Channel Units 1-*n*</sub>
+>(Sum(Proportion of Terrestrial Vegetation x Channel Unit Area)<sub>Channel Units 1-*n*</sub> / Sum(Channel Unit Area)<sub>Channel Units 1-*n*</sub>) * 100
    
 >##### Fish Cover: Artificial  
-Sum(Proportion of Artificial x Channel Unit Area)<sub>Channel Units 1-*n*</sub>
+>(Sum(Proportion of Artificial x Channel Unit Area)<sub>Channel Units 1-*n*</sub> / Sum(Channel Unit Area)<sub>Channel Units 1-*n*</sub>) * 100
 
 >##### Fish Cover: Aquatic Vegetation  
-Sum(Proportion of Aquatic Vegetation x Channel Unit Area)<sub>Channel Units 1-*n*</sub>   
+>(Sum(Proportion of Aquatic Vegetation x Channel Unit Area)<sub>Channel Units 1-*n*</sub> / Sum(Channel Unit Area)<sub>Channel Units 1-*n*</sub>) * 100 
 
 >##### Fish Cover: None  
-Sum(Proportion of No Fish Cover x Channel Unit Area)<sub>Channel Units 1-*n*</sub>
+>(Sum(Proportion of No Fish Cover x Channel Unit Area)<sub>Channel Units 1-*n*</sub> / Sum(Channel Unit Area)<sub>Channel Units 1-*n*</sub>) * 100
 
 >##### Fish Cover: Total 
-Sum(Sum(Proportion of Woody Debris x Channel Unit Area)<sub>Channel Units 1-*n*</sub>) + (Sum(Proportion of Terrestrial Vegetation x Channel Unit Area)<sub>Channel Units 1-*n*</sub>) + (Sum(Proportion of Artificial x Channel Unit Area)<sub>Channel Units 1-*n*</sub>) + (Sum(Proportion of Aquatic Vegetation x Channel Unit Area)<sub>Channel Units 1-*n*</sub>))
+>(Sum(Sum(Proportion of Woody Debris x Channel Unit Area)<sub>Channel Units 1-*n*</sub>) + (Sum(Proportion of Terrestrial Vegetation x Channel Unit Area)<sub>Channel Units 1-*n*</sub>) + (Sum(Proportion of Artificial x Channel Unit Area)<sub>Channel Units 1-*n*</sub>) + (Sum(Proportion of Aquatic Vegetation x Channel Unit Area)<sub>Channel Units 1-*n*</sub>)) / Sum(Channel Unit Area)<sub>Channel Units 1-*n*</sub>) * 100 
 
 
 ### Undercut Banks
@@ -106,19 +105,19 @@ Sum(Sum(Proportion of Woody Debris x Channel Unit Area)<sub>Channel Units 1-*n*<
 >2012-Present
 #### Definitions
 >##### Percent Undercut by Area 
-The percent of the wetted channel area with undercut banks. 
+>The percent of the wetted channel area with undercut banks. 
 >##### Percent Undercut by Length 
-The percent of the wetted streambank length that is undercut.
+>The percent of the wetted streambank length that is undercut.
 >##### Total Undercut Area 
-The total area of undercut banks.
+>The total area of undercut banks.
 
 #### Calculations
 >##### Percent Undercut by Area 
-Sum(undercut length * average(undercut width<sub>at 25, 50, 75%</sub>)<sub>1-*n*</sub>) / Wetted Area) * 100
+>Sum(undercut length * average(undercut width<sub>at 25, 50, 75%</sub>)<sub>1-*n*</sub>) / Wetted Area) * 100
 >##### Percent Undercut by Length 
-Sum((undercut length)<sub>1-*n*</sub> / (Wetted Site Length * 2)) * 100
+>Sum((undercut length)<sub>1-*n*</sub> / (Wetted Site Length * 2)) * 100
 >##### Total Undercut Area 
-Sum(undercut length * average(undercut width<sub>at 25, 50, 75%</sub>))<sub>1-*n*</sub>
+>Sum(undercut length * average(undercut width<sub>at 25, 50, 75%</sub>))<sub>1-*n*</sub>
 
 ---
 
