@@ -173,6 +173,7 @@ The distribution and size of stream bed particles provides an indication of pote
 
 
 ### Applicability Example
+>A reduction in channel complexity due to a lack of large woody debris has been identified as a factor limiting salmonid production in the Asotin Creek watershed. In 2012, after the initial CHaMP survey was completed, a series of Post Assisted Log Structures (PALS) were installed that are designed to increase channel complexity by disrupting flow paths and creating constriction forced pools, eddies, and bars. Prior to restoration at site ASW00001-SF-F3 P3BR on the S.F. Asotin Creek, pre-treatment ocular estimates show that the channel was dominated by cobble substrate (64-256 mm). Post treatment ocular estimates indicate that the PALS may be contributing to a reduction in particle sizes by slowing down water, sorting sediment, and creating more depositional features with smaller substrate such as bars. This can be seen by the significant decrease in cobbles and increase in course and fine gravels within the site (Figure 5).
 
-
-![](http://i.imgur.com/a6EVOpS.png)
+>![](http://i.imgur.com/a6EVOpS.png)
+**Figure 5.** Ocular substrate estimates at site ASW00001-SF-F3 P3BR illustrating a shift in size classes after restoration.
