@@ -47,10 +47,24 @@ Large Woody Debris (LWD) is an important component of quality habitat, especiall
 >Number of large wood pieces per 100 meters within the bankfull channel.
 
 #### Calculations
+
 >##### Large Wood Frequency: Wetted  
->(Count wetted LWD / Wetted Site Length) * 100.
+>2011: (Count wetted LWD / Wetted Site Length) * 100.  Note that wood in jams is not designated in the wetted or bankfull areas and LargeWoodType=NULL for jam wood.  Jam wood is included in the wetted channel type counts even though LargeWoodType=NULL
+
+>2012: (Count wetted LWD / Wetted Site Length) * 100.  Wood in jams were tracked in the Woody Debris Jam measurement table, which is separate from the individual wood counts in Large Woody Debris.  Total wetted LWD counts should include wood counts from both individual and jam tables.
+
+>2013: (Count wetted LWD / Wetted Site Length) * 100. Measurement data stored in LargeWoodyDebris table only (Jams no longer tracked)
+
+>2014-2017: (Count wetted LWD / Wetted Site Length) * 100. Measurement data stored in LargeWoodPiece table since size classes no longer used.
+
 >##### Large Wood Frequency: Bankfull  
->((Count bankfull LWD) + (Count wetted LWD)) / Wetted Site Length) * 100.
+>2011: ((Count bankfull LWD) + (Count wetted LWD)) / Wetted Site Length) * 100. Note that wood in jams is not designated in the wetted or bankfull areas and LargeWoodType=NULL for jam wood.  Jam wood is included in the wetted channel type counts even though LargeWoodType=NULL
+
+>2012: ((Count bankfull LWD) + (Count wetted LWD)) / Wetted Site Length) * 100. Wood in jams were tracked in the Woody Debris Jam measurement table, which is separate from the individual wood counts in Large Woody Debris.  Total wetted LWD counts should include wood counts from both individual and jam tables.
+
+>2013: ((Count bankfull LWD) + (Count wetted LWD)) / Wetted Site Length) * 100.  Measurement data stored in LargeWoodyDebris table only (Jams no longer tracked)
+
+>2014-2017: ((Count bankfull LWD) + (Count wetted LWD)) / Wetted Site Length) * 100.  Measurement data stored in LargeWoodPiece table since size classes no longer used.
 
 ### Large Wood Volume
 
