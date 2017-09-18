@@ -50,7 +50,7 @@ The distribution and size of stream bed particles provides an indication of pote
 >Substrate D16, D50, D84: 2011-Present
 >
 >Substrate Embeddedness Avg: 2012-Present    
-
+The Embeddedness calculation for 2011 did not include 
 #### Definitions
 >##### D16  
 >Diameter of the 16th percentile particle.
@@ -70,7 +70,7 @@ The distribution and size of stream bed particles provides an indication of pote
 > Diameter of the 84th percentile particle.
 >##### Embeddedness Avg  
 > Average(percent buried x percent fines)
-
+Note that Percent Fines is NULL when Percent buried is 0%.
 ----------
 
 ### Ocular Estimates
