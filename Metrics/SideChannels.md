@@ -41,9 +41,9 @@ Side channels within the active bankfull channel are subdivided into two categor
 
 |Metric Name|Metric Short Name|Unit of Measure|Ecological Concern|Engine
 |:---|:---|:---|:---|:---|
-|Wetted Large Side Channel Area|WetSCL_Area |m<sup>2</sup>	  |Side Channel Conditions|Aux+RBT|
-|Wetted Small Side Channel Area|WetSCS_Area |m<sup>2</sup>|Side Channel Conditions|Aux+RBT|
-|Wetted Side Channel Percent By Area|WetSC_Pct |Percent|Side Channel Conditions|Aux+RBT|
+|Wetted Large Side Channel Area|WetSCL_Area |m<sup>2</sup>	  |Side Channel Conditions|Aux+Topo|
+|Wetted Small Side Channel Area|WetSCS_Area |m<sup>2</sup>|Side Channel Conditions|Aux+Topo|
+|Wetted Side Channel Percent By Area|WetSC_Pct |Percent|Side Channel Conditions|Aux+Topo|
 
 #### Protocol Years
 >2014-Present  
