@@ -9,7 +9,7 @@ Depth is one of two variables that are used to describe the cross sectional form
 
 Width to depth ratios describe the cross-sectional shape of a channel and indicate the available energy within the channel to move sediment at various discharges. Changes in width to depth ratios provide an indication of channel instability and the adjustment of channels due to altered hydrologic and sediment regimes.
 ## Methods
->All widths and depths are derived from the topographic data and calculated by the River Bathymetry Toolkit.
+>All widths and depths are derived from the topographic data and calculated by the Topo Engine (formerly by River Bathymetry Toolkit).
 >
 #### Widths
 >Wetted and bankfull widths are derived from two different methods:
@@ -63,12 +63,12 @@ Width to depth ratios describe the cross-sectional shape of a channel and indica
 
 |Metric Name|Metric Short Name|Unit of Measure|Ecological Concern|Engine
 |:---|:---|:---|:---|:---|
-|Wetted Width Avg|WetWdth_Avg  |m	  |Channel Form|RBT|
-|Wetted Width CV|WetWdth_CV     |dimensionless  |Channel Form|RBT|
-|Wetted Width Integrated|WetWdth_Int    |m  |Channel Form|RBT|
-|Wetted Width Avg|BfWdth_Avg      |m	  |Channel Form|RBT|
-|Wetted Width Avg|BfWdth_CV       |dimensionless	  |Channel Form|RBT|
-|Bankfull Width Integrated|BfWdthInt       |m	  |Channel Form|RBT|
+|Wetted Width Avg|WetWdth_Avg  |m	  |Channel Form|Topo|
+|Wetted Width CV|WetWdth_CV     |dimensionless  |Channel Form|Topo|
+|Wetted Width Integrated|WetWdth_Int    |m  |Channel Form|Topo|
+|Wetted Width Avg|BfWdth_Avg      |m	  |Channel Form|Topo|
+|Wetted Width Avg|BfWdth_CV       |dimensionless	  |Channel Form|Topo|
+|Bankfull Width Integrated|BfWdthInt       |m	  |Channel Form|Topo|
 
 #### Protocol Years
 >2011-Present   
@@ -107,12 +107,12 @@ Width to depth ratios describe the cross-sectional shape of a channel and indica
 
 |Metric Name|Metric Short Name|Unit of Measure|Ecological Concern|Engine
 |:---|:---|:---|:---|:---|
-|Wetted Depth SD|DpthWet_SD  |m	  |Channel Form|RBT|
-|Bankfull Depth Avg|DpthBf_Avg |m  |Channel Form|RBT|
-|Bankfull Depth Max|DpthBf_Max    |m  |Channel Form|RBT|
-|Thalweg Depth Avg|DpthThlwg_Avg     |m	  |Channel Form|RBT|
-|Thalweg Depth CV|DpthThlwg_CV      |dimensionless	  |Channel Form|RBT|
-|Residual Pool Depth|PoolResidDpth      |m	  |Channel Form|RBT|
+|Wetted Depth SD|DpthWet_SD  |m	  |Channel Form|Topo|
+|Bankfull Depth Avg|DpthBf_Avg |m  |Channel Form|Topo|
+|Bankfull Depth Max|DpthBf_Max    |m  |Channel Form|Topo|
+|Thalweg Depth Avg|DpthThlwg_Avg     |m	  |Channel Form|Topo|
+|Thalweg Depth CV|DpthThlwg_CV      |dimensionless	  |Channel Form|Topo|
+|Residual Pool Depth|PoolResidDpth      |m	  |Channel Form|Topo|
 
 #### Protocol Years
 >2011-Present   
@@ -150,10 +150,10 @@ Width to depth ratios describe the cross-sectional shape of a channel and indica
 
 |Metric Name|Metric Short Name|Unit of Measure|Ecological Concern|Engine
 |:---|:---|:---|:---|:---|
-|Wetted Width To Depth Ratio Avg|WetWDRat_Avg  |m	  |Channel Form|RBT|
-|Wetted Width To Depth Ratio CV|WetWDRat_CV |dimensionless  |Channel Form|RBT|
-|Bankfull Width To Depth Ratio Avg|BfWDRat_Avg    |m  |Channel Form|RBT|
-|Bankfull Width To Depth Ratio CV|BfWDRat_CV     |dimensionless	  |Channel Form|RBT|
+|Wetted Width To Depth Ratio Avg|WetWDRat_Avg  |m	  |Channel Form|Topo|
+|Wetted Width To Depth Ratio CV|WetWDRat_CV |dimensionless  |Channel Form|Topo|
+|Bankfull Width To Depth Ratio Avg|BfWDRat_Avg    |m  |Channel Form|Topo|
+|Bankfull Width To Depth Ratio CV|BfWDRat_CV     |dimensionless	  |Channel Form|Topo|
 
 
 #### Protocol Years
