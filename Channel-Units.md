@@ -96,6 +96,8 @@ Channel units provide the finest scale of resolution for which data is collected
 |:---|:---|:---|:---|:---|
 |Residual Pool Depth   |PoolResidDpth  |m	  |Instream Structural Complexity|Topo+Aux|
 |Unit Depth Max   |DpthThlwg_Max   |m   |    |Topo+Aux|
+|Thalweg Exit Depth   |DpthThlwgExit   |m   |    |Topo+Aux|
+
 #### Protocol Years
 >2011-Present  
 
