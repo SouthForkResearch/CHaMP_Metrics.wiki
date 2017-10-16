@@ -36,9 +36,9 @@ Channel units provide the finest scale of resolution for which data is collected
 
 |Metric Name|Metric Short Name|Unit of Measure|Ecological Concern|Engine
 |:---|:---|:---|:---|:---|
-|Slow Water/Pool Frequency|SlowWater_Freq   |Count/100m	  |Instream Structural Complexity|RBT+Aux|
-|Fast Turbulent Frequency    |FstTurb_Freq     |Count/100m	  |Instream Structural Complexity|RBT+Aux|
-|Fast Non Turbulent Frequency|FstNT_Freq       |Count/100m	  |Instream Structural Complexity|RBT+Aux|
+|Slow Water/Pool Frequency|SlowWater_Freq   |Count/100m	  |Instream Structural Complexity|Topo+Aux|
+|Fast Turbulent Frequency    |FstTurb_Freq     |Count/100m	  |Instream Structural Complexity|Topo+Aux|
+|Fast Non Turbulent Frequency|FstNT_Freq       |Count/100m	  |Instream Structural Complexity|Topo+Aux|
 
 #### Protocol Years
 >2011-Present  
@@ -58,9 +58,9 @@ Channel units provide the finest scale of resolution for which data is collected
 
 |Metric Name|Metric Short Name|Unit of Measure|Ecological Concern|Engine
 |:---|:---|:---|:---|:---|
-|Slow Water/Pool Volume   |SlowWater_Vol   |m<sup>3</sup>	  |Instream Structural Complexity|RBT+Aux|
-|Fast Turbulent Volume    |FstTurb_Vol     |m<sup>3</sup>	  |Instream Structural Complexity|RBT+Aux|
-|Fast Non Turbulent Volume|FstNT_Vol       |m<sup>3</sup>	  |Instream Structural Complexity|RBT+Aux|
+|Slow Water/Pool Volume   |SlowWater_Vol   |m<sup>3</sup>	  |Instream Structural Complexity|Topo+Aux|
+|Fast Turbulent Volume    |FstTurb_Vol     |m<sup>3</sup>	  |Instream Structural Complexity|Topo+Aux|
+|Fast Non Turbulent Volume|FstNT_Vol       |m<sup>3</sup>	  |Instream Structural Complexity|Topo+Aux|
 
 #### Protocol Years
 >2011-Present 
@@ -80,9 +80,9 @@ Channel units provide the finest scale of resolution for which data is collected
 
 |Metric Name|Metric Short Name|Unit of Measure|Ecological Concern|Engine
 |:---|:---|:---|:---|:---|
-|Slow Water/Pool Percent   |SlowWater_Pct   |Percent	  |Instream Structural Complexity|RBT+Aux|
-|Fast Turbulent Percent    |FstTurb_Pct     |Percent	  |Instream Structural Complexity|RBT+Aux|
-|Fast Non Turbulent Percent|FstNT_Pct       |Percent	  |Instream Structural Complexity|RBT+Aux|
+|Slow Water/Pool Percent   |SlowWater_Pct   |Percent	  |Instream Structural Complexity|Topo+Aux|
+|Fast Turbulent Percent    |FstTurb_Pct     |Percent	  |Instream Structural Complexity|Topo+Aux|
+|Fast Non Turbulent Percent|FstNT_Pct       |Percent	  |Instream Structural Complexity|Topo+Aux|
 
 #### Definition		
 > Percent of wetted area that is identified as a Tier I channel unit type (Slow Water/Pool, Fast Turbulent, Fast Non Turbulent).
@@ -94,8 +94,8 @@ Channel units provide the finest scale of resolution for which data is collected
 
 |Metric Name|Metric Short Name|Unit of Measure|Ecological Concern|Engine
 |:---|:---|:---|:---|:---|
-|Residual Pool Depth   |PoolResidDpth  |m	  |Instream Structural Complexity|RBT+Aux|
-
+|Residual Pool Depth   |PoolResidDpth  |m	  |Instream Structural Complexity|Topo+Aux|
+|Unit Depth Max   |DpthThlwg_Max   |m   |    |Topo+Aux|
 #### Protocol Years
 >2011-Present  
 
