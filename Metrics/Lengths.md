@@ -7,7 +7,7 @@ Lengths
 Lengths describe the longitudinal extent of a site and can be used to standardize metrics. For example, Thalweg Site Length is used to calculate gradient and sinuosity and Wetted Site Length is used to standardized frequency metrics such as Large Woody Debris frequency (count/100m) and channel unit frequencies (i.e., Slow Water/Pools/100m). Comparing site lengths within and between sampling events can also be used as a quality assurance check.  
 
 ## Methods
->All lengths are derived from the topographic data and calculated by the River Bathymetry Toolkit.
+>All lengths are derived from the topographic data and calculated by the Topo Engine (formerly by the River Bathymetry Toolkit).
 >
 >Wetted and bankfull site lengths are calculated from the wetted and bankfull centerlines. Centerlines are derived from the wetted and bankfull extents which in turn are generated from the topographic data (Figure 1). Centerlines can cross bar features/non-qualifying islands (below bankfull) but diverge around qualifying islands (above bankfull) creating centerlines for both the main channel and side channels.
 >
@@ -20,11 +20,11 @@ Lengths describe the longitudinal extent of a site and can be used to standardiz
 
 |Metric Name|Metric Short Name|Unit of Measure|Ecological Concern|Engine
 |:---|:---|:---|:---|:---|
-|Wetted Site Length|Lgth_Wet  |m	  |n/a|RBT|
-|Bankfull Site Length|Lgth_Bf    |m	  |n/a|RBT|
-|Thalweg Site Length|Lgth_Thlwg   |m	  |n/a|RBT|
-|Wetted Channel Total Length|Lgth_WetChnl   |m  |n/a|RBT|
-|Bankfull Channel Total Length|Lgth_BfChnl   |m  |n/a|RBT|
+|Wetted Site Length|Lgth_Wet  |m	  |n/a|Topo|
+|Bankfull Site Length|Lgth_Bf    |m	  |n/a|Topo|
+|Thalweg Site Length|Lgth_Thlwg   |m	  |n/a|Topo|
+|Wetted Channel Total Length|Lgth_WetChnl   |m  |n/a|Topo|
+|Bankfull Channel Total Length|Lgth_BfChnl   |m  |n/a|Topo|
 #### Protocol Years
 >2011-Present  
 
