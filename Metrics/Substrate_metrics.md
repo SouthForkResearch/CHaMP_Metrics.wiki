@@ -77,10 +77,10 @@ Note that Percent Fines is NULL when Percent buried is 0%.
 
 |Metric Name|Metric Short Name|Unit of Measure|Ecological Concern|Engine
 |:---|:---|:---|:---|:---|
-|Substrate Est: Boulders|SubEstBldr   |Percent	  |Substrate|Aux+RBT|
-|Substrate Est: Cobbles|SubEstCbl      |Percent  |Substrate|Aux+RBT|
-|Substrate Est: Coarse and Fine Gravel|SubEstGrvl|Percent|Substrate|Aux+RBT|
-|Substrate Est: Sand and Fines|SubEstSandFines|Percent |Substrate|Aux+RBT|
+|Substrate Est: Boulders|SubEstBldr   |Percent	  |Substrate|Aux+Topo|
+|Substrate Est: Cobbles|SubEstCbl      |Percent  |Substrate|Aux+Topo|
+|Substrate Est: Coarse and Fine Gravel|SubEstGrvl|Percent|Substrate|Aux+Topo|
+|Substrate Est: Sand and Fines|SubEstSandFines|Percent |Substrate|Aux+Topo|
 
 #### Protocol Years
 >2011-Present  
