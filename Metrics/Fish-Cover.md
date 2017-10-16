@@ -45,12 +45,12 @@ Fish cover provides refugia from water velocity, predators, competitors, and tem
 ### Fish Cover
 |Metric Name|Metric Short Name|Unit of Measure|Ecological Concern|Engine
 |:---|:---|:---|:---|:---|
-|Fish Cover: LW|FishCovLW   |Percent	  |Structural Complexity|Aux+RBT|
-|Fish Cover: Terrestrial Vegetation|FishCovTVeg |Percent	  |Structural Complexity|Aux+RBT|
-|Fish Cover: Artificial|FishCovArt   |Percent	  |Structural Complexity|Aux+RBT|
-|Fish Cover: Aquatic Vegetation|FishCovAqVeg|Percent |Structural Complexity|Aux+RBT|
-|Fish Cover: None|FishCovNone|Percent |Structural Complexity|Aux+RBT|
-|Fish Cover: Total|FishCovTotal|Percent |Structural Complexity|Aux+RBT|
+|Fish Cover: LW|FishCovLW   |Percent	  |Structural Complexity|Aux+Topo|
+|Fish Cover: Terrestrial Vegetation|FishCovTVeg |Percent	  |Structural Complexity|Aux+Topo|
+|Fish Cover: Artificial|FishCovArt   |Percent	  |Structural Complexity|Aux+Topo|
+|Fish Cover: Aquatic Vegetation|FishCovAqVeg|Percent |Structural Complexity|Aux+Topo|
+|Fish Cover: None|FishCovNone|Percent |Structural Complexity|Aux+Topo|
+|Fish Cover: Total|FishCovTotal|Percent |Structural Complexity|Aux+Topo|
 
 
 #### Protocol Years
@@ -96,8 +96,8 @@ Fish cover provides refugia from water velocity, predators, competitors, and tem
 ### Undercut Banks
 |Metric Name|Metric Short Name|Unit of Measure|Ecological Concern|Engine
 |:---|:---|:---|:---|:---|
-|Percent Undercut by Area|UcutArea_Pct   |Percent	  |Structural Complexity|Aux+RBT|
-|Percent Undercut by Length|UcutLgth_Pct |Percent	  |Structural Complexity|Aux+RBT|
+|Percent Undercut by Area|UcutArea_Pct   |Percent	  |Structural Complexity|Aux+Topo|
+|Percent Undercut by Length|UcutLgth_Pct |Percent	  |Structural Complexity|Aux+Topo|
 |Total Undercut Area|Ucut_Area   |m<sup>2</sup>	  |Structural Complexity|Aux|
 
 
