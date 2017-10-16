@@ -33,7 +33,7 @@ Gradient, sinuosity, and braidedness are all derived from the topographic survey
 
 |Metric Name|Metric Short Name|Unit of Measure|Ecological Concern|Engine
 |:---|:---|:---|:---|:---|
-|Gradient|Grad   |Percent	  |Channel Form|RBT|
+|Gradient|Grad   |Percent	  |Channel Form|Topo|
 
 #### Protocol Years: 
 >2011-Present  
@@ -53,7 +53,7 @@ Gradient, sinuosity, and braidedness are all derived from the topographic survey
 
 |Metric Name|Metric Short Name|Unit of Measure|Ecological Concern|Engine
 |:---|:---|:---|:---|:---|
-|Sinuosity    |Sin    |Dimensionless	  |Channel Form|RBT|
+|Sinuosity    |Sin    |Dimensionless	  |Channel Form|Topo|
 
 #### Protocol Years: 
 >2011-Present 
@@ -72,8 +72,8 @@ Gradient, sinuosity, and braidedness are all derived from the topographic survey
 
 |Metric Name|Metric Short Name|Unit of Measure|Ecological Concern|Engine
 |:---|:---|:---|:---|:---|
-|Wetted Channel Braidedness|WetBraid      |Ratio|Instream Structural Complexity|RBT|
-|Bankfull Channel Braidedness|BfBraid      |Ratio|Instream Structural Complexity|RBT|
+|Wetted Channel Braidedness|WetBraid      |Ratio|Instream Structural Complexity|Topo|
+|Bankfull Channel Braidedness|BfBraid      |Ratio|Instream Structural Complexity|Topo|
 
 #### Protocol Years: 
 >2014-Present 
