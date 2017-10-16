@@ -27,8 +27,8 @@ Stage specific (low flow, bankfull) areas and volumes are used to quantify the a
 
 |Metric Name|Metric Short Name|Unit of Measure|Ecological Concern|Engine
 |:---|:---|:---|:---|:---|
-|Wetted Area|Area_Wet   |m<sup>2</sup>	  |Habitat Quantity|RBT|
-|Bankfull Area|Area_Bf     |m<sup>2</sup>	  |Habitat Quantity|RBT|
+|Wetted Area|Area_Wet   |m<sup>2</sup>	  |Habitat Quantity|Topo|
+|Bankfull Area|Area_Bf     |m<sup>2</sup>	  |Habitat Quantity|Topo|
 
 #### Protocol Years
 >2011-Present  
@@ -51,8 +51,8 @@ Stage specific (low flow, bankfull) areas and volumes are used to quantify the a
 
 |Metric Name|Metric Short Name|Unit of Measure|Ecological Concern|Engine
 |:---|:---|:---|:---|:---|
-|Wetted Volume|WetVol   |m<sup>3</sup>	  |Habitat Quantity|RBT|
-|Bankfull Volume|BfVol    |m<sup>3</sup>	  |Habitat Quantity|RBT|
+|Wetted Volume|WetVol   |m<sup>3</sup>	  |Habitat Quantity|Topo|
+|Bankfull Volume|BfVol    |m<sup>3</sup>	  |Habitat Quantity|Topo|
 
 #### Protocol Years
 >2011-Present  
